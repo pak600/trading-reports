@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FN 輪替分析｜2026-11-30</title>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;600;700;900&family=IBM+Plex+Mono:wght@300;400;600&family=Noto+Sans+TC:wght@300;400;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #0c0800;
+    --surface: #130e00;
+    --surface2: #1a1200;
+    --border: #2a1f00;
+    --border2: #3d2e00;
+    --orange: #ff9900;
+    --orange2: #ffb300;
+    --blue: #00a8e0;
+    --red: #e53935;
+    --green: #43a047;
+    --muted: #3d2e00;
+    --text: #c8a870;
+    --text2: #6a5020;
+    --white: #fff8e8;
+  }
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body {
+    background: var(--bg);
+    color: var(--text);
+    font-family: 'Noto Sans TC', sans-serif;
+    font-weight: 300;
+    line-height: 1.7;
+    overflow-x: hidden;
+  }
+  body::before {
+    content:'';
+    position:fixed; inset:0;
+    background:
+      radial-gradient(ellipse at 80% 10%, rgba(255,153,0,0.06) 0%, transparent 50%),
+      linear-gradient(rgba(255,153,0,0.015) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(255,153,0,0.015) 1px, transparent 1px);
+    background-size: 100% 100%, 36px 36px, 36px 36px;
+    pointer-events:none; z-index:0;
+  }
+  .container { max-width:1080px; margin:0 auto; padding:0 24px 80px; position:relative; z-index:1; }
+
+  header {
+    padding:56px 0 40px;
+    border-bottom:1px solid var(--border2);
+    position:relative; overflow:hidden;
+  }
+  header::after {
+    content:'AMAZON';
+    position:absolute; right:-20px; top:0;
+    font-family:'Barlow Condensed',sans-serif;
+    font-size:160px; font-weight:900;
+    color:rgba(255,153,0,0.04);
+    letter-spacing:4px; line-height:1;
+    pointer-events:none; white-space:nowrap;
+  }
+  .eyebrow {
+    font-family:'IBM Plex Mono',monospace;
+    font-size:10px; font-weight:600;
+    letter-spacing:4px; color:var(--orange);
+    text-transform:uppercase; margin-bottom:16px;
+    display:flex; align-items:center; gap:10px;
+  }
+  .eyebrow::before { content:''; display:inline-block; width:28px; height:1px; background:var(--orange); }
+  h1 {
+    font-family:'Barlow Condensed',sans-serif;
+    font-size:clamp(60px,10vw,120px);
+    font-weight:900; line-height:0.85;
+    color:var(--white); letter-spacing:2px; margin-bottom:12px;
+  }
+  h1 em { font-style:normal; color:var(--orange); }
+  .meta-row { display:flex; align-items:center; gap:0; flex-wrap:wrap; margin-top:16px; }
+  .mi { font-family:'IBM Plex Mono',monospace; font-size:11px; color:var(--text2); letter-spacing:1px; }
+  .ms { color:var(--border2); margin:0 12px; }
+
+  /* Analyst row */
+  .ar {
+    display:grid; grid-template-columns:repeat(4,1fr);
+    gap:1px; background:var(--border);
+    border:1px solid var(--border2); margin:32px 0 0;
+  }
+  @media(max-width:680px){ .ar { grid-template-columns:repeat(2,1fr); } }
+  .ac { background:var(--surface); padding:16px; text-align:center; }
+  .an { font-family:'IBM Plex Mono',monospace; font-size:9px; font-weight:600; letter-spacing:1.5px; color:var(--text2); text-transform:uppercase; margin-bottom:10px; }
+  .vp { display:inline-block; font-family:'Barlow Condensed',sans-serif; font-size:18px; font-weight:700; letter-spacing:2px; padding:4px 14px; }
+  .vp-hold { background:rgba(255,179,0,0.08); color:var(--orange2); border:1px solid rgba(255,179,0,0.25); }
+  .vp-buy  { background:rgba(67,160,71,0.08); color:var(--green); border:1px solid rgba(67,160,71,0.25); }
+  .vp-sell { background:rgba(229,57,53,0.08); color:var(--red); border:1px solid rgba(229,57,53,0.25); }
+
+  /* Final verdict */
+  .fv {
+    margin:12px 0 32px; padding:24px 28px;
+    background:linear-gradient(135deg,rgba(67,160,71,0.06),transparent);
+    border:1px solid rgba(67,160,71,0.2); border-left:5px solid var(--green);
+    display:flex; align-items:flex-start; gap:24px;
+  }
+  @media(max-width:600px){ .fv { flex-direction:column; gap:14px; header::after { display:none; } } }
+  .fvb {
+    font-family:'Barlow Condensed',sans-serif;
+    font-size:68px; font-weight:900; color:var(--green); line-height:0.85; min-width:160px; letter-spacing:2px;
+  }
+  .fvb span { display:block; font-family:'IBM Plex Mono',monospace; font-size:9px; font-weight:600; letter-spacing:2px; color:rgba(67,160,71,0.5); margin-top:8px; }
+  .fvc h2 { font-family:'IBM Plex Mono',monospace; font-size:9px; font-weight:600; letter-spacing:2px; color:var(--green); text-transform:uppercase; margin-bottom:10px; }
+  .fvc p { font-size:13px; line-height:1.7; color:var(--text); }
+
+  /* Metrics */
+  .mg { display:grid; grid-template-columns:repeat(4,1fr); gap:1px; background:var(--border); border:1px solid var(--border2); margin:28px 0; }
+  @media(max-width:700px){ .mg { grid-template-columns:repeat(2,1fr); } }
+  .mc { background:var(--surface); padding:16px 14px; position:relative; }
+  .mc::after { content:''; position:absolute; top:0; left:0; right:0; height:2px; }
+  .mc-bull::after { background:var(--green); }
+  .mc-bear::after { background:var(--red); }
+  .mc-warn::after { background:var(--orange); }
+  .mc-neu::after  { background:var(--muted); }
+  .mc-lbl { font-family:'IBM Plex Mono',monospace; font-size:9px; font-weight:600; letter-spacing:2px; text-transform:uppercase; color:var(--text2); margin-bottom:8px; }
+  .mc-val { font-family:'Barlow Condensed',sans-serif; font-size:30px; font-weight:700; color:var(--white); line-height:1; margin-bottom:4px; }
+  .mc-sig { font-family:'IBM Plex Mono',monospace; font-size:10px; line-height:1.4; }
+  .mc-bull .mc-sig { color:var(--green); }
+  .mc-bear .mc-sig { color:var(--red); }
+  .mc-warn .mc-sig { color:var(--orange); }
+  .mc-neu  .mc-sig { color:var(--text2); }
+
+  section { margin:52px 0; }
+  .sh { display:flex; align-items:center; gap:14px; margin-bottom:22px; padding-bottom:10px; border-bottom:1px solid var(--border2); }
+  .sn { font-family:'IBM Plex Mono',monospace; font-size:10px; font-weight:600; color:var(--orange); letter-spacing:2px; }
+  .st { font-family:'Barlow Condensed',sans-serif; font-size:28px; font-weight:700; color:var(--white); letter-spacing:2px; }
+
+  .dg { display:grid; grid-template-columns:1fr 1fr; gap:12px; }
+  @media(max-width:600px){ .dg { grid-template-columns:1fr; } }
+  .dc { background:var(--surface); border:1px solid var(--border2); padding:20px; }
+  .dc-bull { border-top:3px solid var(--green); }
+  .dc-bear { border-top:3px solid var(--red); }
+  .dc h3 { font-family:'IBM Plex Mono',monospace; font-size:9px; font-weight:600; letter-spacing:2px; text-transform:uppercase; margin-bottom:14px; }
+  .dc-bull h3 { color:var(--green); }
+  .dc-bear h3 { color:var(--red); }
+  .fac { display:flex; gap:10px; font-size:12.5px; margin-bottom:10px; line-height:1.5; color:var(--text); }
+
+  /* OBV */
+  .obv-wrap { background:var(--surface); border:1px solid var(--border2); border-top:3px solid var(--blue); padding:24px; }
+  .obv-intro { font-size:13px; line-height:1.8; color:var(--text); margin-bottom:20px; padding-bottom:16px; border-bottom:1px solid var(--border2); }
+  .obv-intro strong { color:var(--blue); }
+  .obv-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:10px; margin:16px 0; }
+  @media(max-width:600px){ .obv-grid { grid-template-columns:1fr; } }
+  .obv-card { background:var(--bg); border:1px solid var(--border2); padding:14px; }
+  .obv-card h4 { font-family:'IBM Plex Mono',monospace; font-size:9px; font-weight:600; letter-spacing:1.5px; text-transform:uppercase; margin-bottom:10px; padding-bottom:6px; border-bottom:1px solid var(--border); }
+  .obv-card p { font-size:12px; color:var(--text); line-height:1.6; }
+  .obv-bull h4 { color:var(--blue); }
+  .obv-warn h4 { color:var(--orange); }
+  .obv-bear h4 { color:var(--red); }
+  .obv-bull { border-top:2px solid var(--blue); }
+  .obv-warn { border-top:2px solid var(--orange); }
+  .obv-bear { border-top:2px solid var(--red); }
+
+  .obv-table { width:100%; border-collapse:collapse; font-size:12.5px; margin:16px 0; }
+  .obv-table th { font-family:'IBM Plex Mono',monospace; font-size:9px; font-weight:600; letter-spacing:1.5px; text-transform:uppercase; color:var(--text2); padding:10px 12px; text-align:left; border-bottom:1px solid var(--border2); }
+  .obv-table td { padding:10px 12px; border-bottom:1px solid rgba(42,31,0,0.5); vertical-align:top; line-height:1.5; }
+  .obv-table tr:hover td { background:rgba(255,153,0,0.02); }
+
+  .obv-verdict { background:rgba(0,168,224,0.04); border:1px solid rgba(0,168,224,0.15); border-left:4px solid var(--blue); padding:16px 20px; margin-top:16px; font-size:13px; line-height:1.7; color:var(--text); }
+  .obv-verdict strong { color:var(--blue); }
+
+  /* Scale-in plan */
+  .scale-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:10px; margin:16px 0; }
+  @media(max-width:700px){ .scale-grid { grid-template-columns:1fr; } }
+  .sbox { background:var(--surface); border:1px solid var(--border2); padding:18px; }
+  .sbox h3 { font-family:'IBM Plex Mono',monospace; font-size:9px; font-weight:600; letter-spacing:1.5px; text-transform:uppercase; color:var(--orange); margin-bottom:10px; padding-bottom:8px; border-bottom:1px solid var(--border); }
+  .sbox .bnum { font-family:'Barlow Condensed',sans-serif; font-size:40px; font-weight:700; line-height:1; margin:6px 0; }
+  .snote { font-family:'IBM Plex Mono',monospace; font-size:10px; color:var(--text2); margin-top:8px; line-height:1.5; }
+
+  .tag { display:inline-block; font-family:'IBM Plex Mono',monospace; font-size:9px; font-weight:600; letter-spacing:1px; padding:2px 8px; }
+  .tg-bull { background:rgba(67,160,71,0.07); color:var(--green); border:1px solid rgba(67,160,71,0.2); }
+  .tg-bear { background:rgba(229,57,53,0.07); color:var(--red); border:1px solid rgba(229,57,53,0.2); }
+  .tg-warn { background:rgba(255,153,0,0.07); color:var(--orange); border:1px solid rgba(255,153,0,0.2); }
+  .tg-blue { background:rgba(0,168,224,0.07); color:var(--blue); border:1px solid rgba(0,168,224,0.2); }
+
+  .trigger-box { background:var(--surface); border:1px solid var(--border2); border-left:4px solid var(--green); padding:18px 22px; margin:14px 0; }
+  .trigger-box h3 { font-family:'IBM Plex Mono',monospace; font-size:9px; font-weight:600; letter-spacing:2px; text-transform:uppercase; color:var(--green); margin-bottom:12px; }
+  .tr-row { display:flex; gap:12px; font-size:12.5px; padding:8px 0; border-bottom:1px solid rgba(42,31,0,0.4); line-height:1.5; color:var(--text); }
+  .tr-row:last-child { border-bottom:none; }
+  .trn { font-family:'Barlow Condensed',monospace; font-size:22px; font-weight:700; color:var(--orange); min-width:24px; line-height:1.2; }
+
+  .wb { background:rgba(229,57,53,0.03); border:1px solid rgba(229,57,53,0.15); border-left:4px solid var(--red); padding:16px 20px; margin:14px 0; font-size:13px; line-height:1.7; color:var(--text); }
+  .wb strong { color:var(--red); }
+
+  .sum-box { background:var(--surface); border:1px solid var(--border2); padding:24px; font-size:13px; line-height:1.85; color:var(--text); }
+  .sum-box p { margin-bottom:14px; }
+  .sum-box p:last-child { margin-bottom:0; font-family:'IBM Plex Mono',monospace; font-size:11px; font-weight:600; color:var(--orange); letter-spacing:1px; }
+
+  footer { border-top:1px solid var(--border2); padding:28px 0; margin-top:60px; }
+  .fi { display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:12px; }
+  footer p { font-family:'IBM Plex Mono',monospace; font-size:10px; color:var(--text2); letter-spacing:1px; }
+  .disc { background:rgba(255,153,0,0.02); border:1px solid rgba(255,153,0,0.08); padding:14px 18px; margin-top:20px; font-family:'IBM Plex Mono',monospace; font-size:10px; color:var(--text2); line-height:1.6; }
+
+  @keyframes fadeUp { from { opacity:0; transform:translateY(18px); } to { opacity:1; transform:translateY(0); } }
+  .container > * { animation:fadeUp 0.5s ease both; }
+  header { animation-delay:0s; }
+  .ar { animation-delay:0.06s; }
+  .fv { animation-delay:0.10s; }
+  .mg { animation-delay:0.14s; }
+  section:nth-of-type(1) { animation-delay:0.18s; }
+  section:nth-of-type(2) { animation-delay:0.22s; }
+  section:nth-of-type(3) { animation-delay:0.26s; }
+  section:nth-of-type(4) { animation-delay:0.30s; }
+  section:nth-of-type(5) { animation-delay:0.34s; }
+  section:nth-of-type(6) { animation-delay:0.38s; }
+</style>
+</head>
+<body>
+<div class="container">
+  <header>
+    <div class="eyebrow">NYSE · FN · FABRINET · AI 光通訊代工</div>
+    <h1>Fabrinet<br><em>FN</em></h1>
+    <div class="meta-row">
+      <span class="mi">收盤參考 $326.07（11/30）</span><span class="ms">|</span><span class="mi">分析日 2026-11-30</span><span class="ms">|</span><span class="mi">三日輪替第 1 組</span><span class="ms">|</span><span class="mi">TradingAgents（Nemotron 免費模型）＋ Claude 幕僚校正</span>
+    </div>
+  </header>
+
+  <div class="ar">
+<div class="ac"><div class="an">技術面</div><div class="vp vp-hold">HOLD</div></div>
+<div class="ac"><div class="an">基本面</div><div class="vp vp-buy">低估值</div></div>
+<div class="ac"><div class="an">交易員</div><div class="vp vp-buy">BUY</div></div>
+<div class="ac"><div class="an">投資組合經理</div><div class="vp vp-buy">OVERWEIGHT</div></div>
+  </div>
+
+  <div class="fv" style="border-left-color:var(--green);background:linear-gradient(135deg, rgba(67,160,71,0.06), transparent)">
+    <div class="fvb" style="color:var(--green)">OVERWEIGHT<span>投組經理最終裁決</span></div>
+    <div class="fvc">
+      <h2 style="color:var(--green)">最終裁決｜$307 附近微倉試單，$264 硬停損，雙重確認才加碼</h2>
+      <p>模型建議以目標配置 10–15% 在 $307 附近建立起始部位（11/30 收盤 $326.07 已高於進場價 6.2%），收盤跌破 $264（52 週低點附近，-19.0%）停損；僅在放量收復 50 日線 $371（+13.8%）且存貨回落／自由現金流轉正時，才加碼至完整權重，總部位上限 3–5%。目標價 $375（+15.0%）、第二目標 $510（200 日線），期間 3–6 個月。</p>
+    </div>
+  </div>
+
+  <div class="mg">
+<div class="mc mc-neu"><div class="mc-lbl">收盤參考</div><div class="mc-val">$326.07</div><div class="mc-sig">11/30 收盤 +6.01%（報告用 11/27 $307.59）</div></div>
+<div class="mc mc-bull"><div class="mc-lbl">10日EMA</div><div class="mc-val">$313.42</div><div class="mc-sig">▲ 現價高 4.0%</div></div>
+<div class="mc mc-bear"><div class="mc-lbl">50日SMA</div><div class="mc-val">$370.90</div><div class="mc-sig">▼ 需 +13.8% 收復</div></div>
+<div class="mc mc-bear"><div class="mc-lbl">200日SMA</div><div class="mc-val">$509.07</div><div class="mc-sig">▼ 需 +56.1% 收復</div></div>
+<div class="mc mc-warn"><div class="mc-lbl">MACD</div><div class="mc-val">-17.13</div><div class="mc-sig">柱 +1.64 剛金叉</div></div>
+<div class="mc mc-neu"><div class="mc-lbl">RSI</div><div class="mc-val">48.52</div><div class="mc-sig">中性</div></div>
+<div class="mc mc-warn"><div class="mc-lbl">ATR</div><div class="mc-val">$30.75</div><div class="mc-sig">約現價 9.4%</div></div>
+<div class="mc mc-bull"><div class="mc-lbl">模型目標價</div><div class="mc-val">$375</div><div class="mc-sig">距現價 +15.0%</div></div>
+  </div>
+
+  <!-- 01 Bull vs Bear -->
+  <section>
+    <div class="sh"><span class="sn">01</span><span class="st">多空論戰</span></div>
+    <div class="dg">
+      <div class="dc dc-bull">
+        <h3>▲ 多方論點</h3>
+<div class="fac"><span style="color:var(--green)">▲</span><span>前瞻 P/E 約 13.6 倍（$326/$24）、PEG 0.86，ROE 21%</span></div>
+<div class="fac"><span style="color:var(--green)">▲</span><span>季營收年增約 51%（9.78→14.74 億美元）</span></div>
+<div class="fac"><span style="color:var(--green)">▲</span><span>MACD 柱轉正 +1.64，短線動能改善</span></div>
+<div class="fac"><span style="color:var(--green)">▲</span><span>11/30 爆量 3.34 倍、單日 +6.01%</span></div>
+<div class="fac"><span style="color:var(--green)">▲</span><span>20 日 OBV 看多背離：價 -0.37%、OBV +0.50</span></div>
+      </div>
+      <div class="dc dc-bear">
+        <h3>▼ 空方論點</h3>
+<div class="fac"><span style="color:var(--red)">▼</span><span>價格仍低於 50/200 日線，200 日線持續下彎</span></div>
+<div class="fac"><span style="color:var(--red)">▼</span><span>TTM 自由現金流 -2.47 億美元，最新季 -1.38 億</span></div>
+<div class="fac"><span style="color:var(--red)">▼</span><span>最新季淨利 1.03 億、EPS 2.86 較前季 3.83 下滑</span></div>
+<div class="fac"><span style="color:var(--red)">▼</span><span>OBV 52 週百分位僅 12.5，60 日 OBV -2.78</span></div>
+<div class="fac"><span style="color:var(--red)">▼</span><span>ATR 約 9.4%，$264 停損距離 -19% 過寬</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 02 OBV -->
+  <section>
+    <div class="sh"><span class="sn">02</span><span class="st">OBV 能量潮策略完整分析</span></div>
+    <div class="obv-wrap">
+      <div class="obv-intro"><strong>OBV（能量潮）</strong>以累積漲跌成交量判斷資金流向。以下數字皆來自 11/30 OBV JSON（以 50 日均量倍數正規化）。FN 出現<strong>短長分歧</strong>：20 日價平量增（看多背離），但 60 日仍是量價同步下跌，長線籌碼位於低檔。</div>
+      <div class="obv-grid">
+        <div class="obv-card obv-bull"><h4>✦ 長線 OBV 趨勢</h4><p>60 日價格 -17.45%、OBV -2.78 日均量，判讀為「同步下跌（量價確認空頭）」。OBV 52 週百分位 12.5，非 60 日新高或新低。</p></div>
+        <div class="obv-card obv-warn"><h4>⚠ 近期 OBV</h4><p>20 日價格 -0.37%、OBV +0.50 日均量，判讀為「看多背離（價跌量撐，疑似吸籌）」；20 日上漲/下跌量比 1.04，OBV 高於 20 日 EMA，20EMA 低於 50EMA。</p></div>
+        <div class="obv-card obv-bear"><h4>▼ 量價背離與風險</h4><p>近 10 日爆量日 11/30：量 3.34 倍 50 日均量、當日 +6.01%。近 9 週淨量：10/09 -0.17、10/16 -5.17、10/23 -2.86、10/30 +0.52、11/06 -0.70、11/13 -0.89、11/20 -1.31、11/27 +0.06、12/04（本週僅 1 日） +3.34，9 週中 3 週淨流入。</p></div>
+      </div>
+      <table class="obv-table">
+        <thead><tr><th>OBV 訊號</th><th>當前狀況</th><th>研判</th><th>行動意義</th></tr></thead>
+        <tbody>
+<tr><td style="color:var(--white)"><strong>60 日量價</strong></td><td>價 -17.45%，OBV -2.78</td><td><span class="tag tg-bear">量價確認空頭</span></td><td>中期資金撤出，反彈宜減碼</td></tr>
+<tr><td style="color:var(--white)"><strong>20 日量價</strong></td><td>價 -0.37%，OBV +0.50</td><td><span class="tag tg-bull">看多背離</span></td><td>價跌量撐，留意吸籌</td></tr>
+<tr><td style="color:var(--white)"><strong>OBV 均線</strong></td><td>OBV 高於 20EMA；20EMA 低於 50EMA</td><td><span class="tag tg-warn">轉折中</span></td><td>觀察 20EMA 能否上穿 50EMA</td></tr>
+<tr><td style="color:var(--white)"><strong>52 週百分位</strong></td><td>12.5%，非 60 日新高或新低</td><td><span class="tag tg-bear">低檔</span></td><td>長線籌碼偏弱</td></tr>
+<tr><td style="color:var(--white)"><strong>上漲/下跌量比</strong></td><td>20 日 1.04</td><td><span class="tag tg-warn">多空拉鋸</span></td><td>站上 1.2 才算轉強</td></tr>
+        </tbody>
+      </table>
+      <div class="obv-verdict"><strong>OBV 綜合研判：</strong>11/30 單日 3.34 倍爆量上漲 +6.01%，本週淨量 <strong>+3.34</strong> 為 9 週最大流入，20 日量比回到 1.04、OBV 站上 20EMA，是近兩個月最明確的吸籌訊號；但 20EMA 仍低於 50EMA、52 週百分位 12.5，屬「止跌初訊」而非趨勢反轉。資金面<strong>部分支持</strong>模型的微倉試單，不支持重倉。</div>
+    </div>
+  </section>
+
+  <!-- 03 Plan -->
+  <section>
+    <div class="sh"><span class="sn">03</span><span class="st">交易計畫</span></div>
+    <div class="scale-grid">
+<div class="sbox"><h3>起始部位</h3><div class="bnum" style="color:var(--green)">10–15%</div><div class="snote">目標配置的一成多</div></div>
+<div class="sbox"><h3>硬停損</h3><div class="bnum" style="color:var(--orange)">$264</div><div class="snote">距現價 -19.0%</div></div>
+<div class="sbox"><h3>目標價</h3><div class="bnum" style="color:var(--green)">$375</div><div class="snote">距現價 +15.0%</div></div>
+    </div>
+    <div class="trigger-box">
+      <h3>模型的操作條件</h3>
+<div class="tr-row"><div class="trn">01</div><div>在 $307 附近建立起始部位（現價已高於進場價 6.2%，原進場區失效）</div></div>
+<div class="tr-row"><div class="trn">02</div><div>收盤跌破 <strong>$264</strong>（-19.0%）停損，並設時間停損</div></div>
+<div class="tr-row"><div class="trn">03</div><div>加碼條件：放量收復 50 日線 $371（+13.8%）且單季存貨回落／自由現金流轉正；總部位上限 3–5%</div></div>
+    </div>
+    <div class="wb">⚠️ ATR $30.75 約為現價 9.4%，$264 停損需承受約 2 倍 ATR 回撤；進場價 $307 已被 11/30 跳空越過。 本頁僅轉述模型提案，不構成建議。</div>
+  </section>
+
+  <!-- 04 Summary -->
+  <section>
+    <div class="sh"><span class="sn">04</span><span class="st">幕僚戰略總評</span></div>
+    <div class="sum-box">
+      <p><strong style="color:var(--white)">投組經理結論：</strong>Overweight——估值錯配（前瞻 P/E 13.6、PEG 0.86）大於技術面破壞；但用微倉、硬停損與雙重確認控制下檔，並引用過去三次 Underweight 皆方向錯誤的教訓。</p>
+      <p><strong style="color:var(--white)">風險團隊觀點：</strong>激進派主張直接買進（$307 進、$264 停損）；中立派修正現金數字並主張小倉；保守派認為下跌趨勢確立不應進場。投組經理採中立派折衷。</p>
+      <p><strong style="color:var(--orange)">① 新聞補充：</strong>11/30 AI 族群反彈，那斯達克 +1.45%，但標普與那指仍寫下 2008 年以來最差的 11 月；FN 當日收 $326.07（+6.01%），成交量為 50 日均量 3.34 倍。11 月初 FN 公布創紀錄季度並給出偏多財測。Fed 12/9 升息 1 碼機率約 95%，高估值成長股仍受利率左右。</p>
+      <p><strong style="color:var(--orange)">② 可疑數據：</strong>決策稱「TTM 自由現金流 -$2.47B」，基本面原表為 -2.47 億美元（約 -$247M），<strong>放大 10 倍</strong>；交易員「現金 $7.6B」實為 7.56 億美元（約 $756M），亦放大 10 倍；多方「季營收 $9.78B→$14.74B」應為 9.78→14.74 億美元。「Debt/Equity 3.11」與總權益 25.16 億對照不合理，疑為百分比。</p>
+      <p><strong style="color:var(--orange)">③ 模型品質：</strong>本報告使用 OpenRouter 免費模型（NVIDIA Nemotron），常見單位錯誤、引用過期收盤價與推理跳躍，請作為參考而非唯一依據。</p>
+      <p><strong style="color:var(--orange)">④ 目標價說明：</strong>模型目標價為 12 個月（或報告所列期間）前瞻估值，<strong>不是買進訊號</strong>。$375 約等於 50 日線，與現價距離 +15.0%。</p>
+      <p>新聞來源：<a href="https://www.fool.com/coverage/stock-market-today/2026/11/30/stock-market-today-nov-30-ai-stocks-rebound-but-s-and-p-500-and-nasdaq-post-worst-november-since-2008/" style="color:var(--orange2)" target="_blank" rel="noopener">Motley Fool：11/30 美股收盤</a>、<a href="https://stockstotrade.com/news/fabrinet-fn-news-2026_11_03/" style="color:var(--orange2)" target="_blank" rel="noopener">StocksToTrade：FN 創紀錄季度</a>、<a href="https://kalkine.com/news/general-news/how-optical-networking-stocks-staged-a-comeback-on-black-friday" style="color:var(--orange2)" target="_blank" rel="noopener">Kalkine：光通訊股黑色星期五反彈</a>、<a href="https://www.riotimesonline.com/global-economy-briefing-november-30-2026/" style="color:var(--orange2)" target="_blank" rel="noopener">Rio Times：Fed 升息機率 95%</a></p>
+    </div>
+  </section>
+
+  <!-- 05 Staff Review -->
+  <section>
+    <div class="sh"><span class="sn">05</span><span class="st">幕僚複審辯論</span></div>
+    <div class="obv-wrap">
+      <div class="obv-intro"><strong>複審方法：</strong>以 TradingAgents 分析師提供的原始數據（技術面、基本面、OBV），先以 $326.07（11/30） 校正，並補查近期新聞，再由幕僚獨立進行一輪多空辯論。標示為「疑似錯誤」的數據不作為論據。</div>
+      <table class="obv-table">
+        <thead><tr><th>數據</th><th>報告值</th><th>校正後</th><th>狀態</th></tr></thead>
+        <tbody>
+<tr><td style="color:var(--white)"><strong>收盤價</strong></td><td>$307.59（11/27）</td><td>$326.07（11/30，+6.01%）</td><td><span class="tag tg-warn">報告過期</span></td></tr>
+<tr><td style="color:var(--white)"><strong>進場價距離</strong></td><td>$307 進場</td><td>現價高於進場價 6.2%</td><td><span class="tag tg-warn">計畫失效</span></td></tr>
+<tr><td style="color:var(--white)"><strong>TTM 自由現金流</strong></td><td>-$2.47B（決策）</td><td>-2.47 億美元（約 -$247M）</td><td><span class="tag tg-bear">疑似錯誤</span></td></tr>
+<tr><td style="color:var(--white)"><strong>現金</strong></td><td>$7.6B（交易員）</td><td>7.56 億美元</td><td><span class="tag tg-bear">疑似錯誤</span></td></tr>
+<tr><td style="color:var(--white)"><strong>前瞻 P/E</strong></td><td>13.6 倍</td><td>$326.07／$24 ≈ 13.6 倍</td><td><span class="tag tg-bull">已驗證</span></td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="dg">
+      <div class="dc dc-bull">
+        <h3>▲ 多方最強論證</h3>
+<div class="fac"><span style="color:var(--green)">▲</span><span>前瞻 P/E 13.6、PEG 0.86，季營收年增約 51%，估值與成長錯配</span></div>
+<div class="fac"><span style="color:var(--green)">▲</span><span>11/30 爆量 3.34 倍上漲 +6.01%，本週淨量 +3.34 為 9 週最大</span></div>
+<div class="fac"><span style="color:var(--green)">▲</span><span>20 日 OBV 看多背離（價 -0.37%、OBV +0.50），量比回到 1.04</span></div>
+      </div>
+      <div class="dc dc-bear">
+        <h3>▼ 空方最強論證</h3>
+<div class="fac"><span style="color:var(--red)">▼</span><span>TTM 自由現金流約 -$247M，最新季營運現金流僅約 $21M、資本支出約 $159M</span></div>
+<div class="fac"><span style="color:var(--red)">▼</span><span>OBV 52 週百分位 12.5、60 日 OBV -2.78，長線資金尚未回流</span></div>
+<div class="fac"><span style="color:var(--red)">▼</span><span>現價仍低於 50 日線 12%、200 日線 36%，最新季 EPS 環比下滑</span></div>
+      </div>
+    </div>
+    <div class="trigger-box">
+      <h3>交叉反駁</h3>
+<div class="tr-row"><div class="trn">01</div><div>多方回應：單日爆量加上 20 日看多背離，是本輪少見的資金回流證據，估值已提供安全邊際。</div></div>
+<div class="tr-row"><div class="trn">02</div><div>空方回應：一天的爆量不能抵銷 60 日流出與 12.5 的長線百分位；現金流為負時，低本益比可能只是週期高點的假象。</div></div>
+<div class="tr-row"><div class="trn">03</div><div>勝負關鍵：<strong>60 日 OBV 能否轉正</strong>。爆量後若 OBV 守住 20EMA 並帶動 20EMA 上穿 50EMA，模型的 Overweight 才有資金面背書。</div></div>
+    </div>
+    <div class="sum-box">
+      <p><strong style="color:var(--white)">幕僚評級：</strong><span class="vp vp-hold" style="display:inline-block;margin:0 8px">HOLD</span>與模型分歧（模型：Overweight）</p>
+      <p>與模型分歧（模型：Overweight）。翻盤論點是<strong>現金流與長線 OBV</strong>：自由現金流仍為負，60 日 OBV -2.78、52 週百分位 12.5，單日爆量尚不足以確認底部；且模型 $307 進場價已被跳空越過。不進一步降到 Underweight，是因為前瞻 P/E 13.6 與 20 日看多背離、3.34 倍上漲爆量都是真實的止跌訊號。</p>
+      <p><strong style="color:var(--orange)">依現價的觀察條件：</strong></p><p>▶ $307–313（10 日 EMA 與原進場價，-4%～-6%）：回測守住且 OBV 不跌回 20EMA 下，才算爆量有效</p><p>▶ $371（50 日線，+13.8%）：放量收復且 20EMA 上穿 50EMA，才是趨勢翻多確認</p><p>▶ 下一季存貨與自由現金流：若轉正，現金流疑慮解除；$264（-19.0%）為長線失效點</p>
+      <p style="color:var(--muted)">幕僚複審使用與模型相同的原始資料，只是加上資料校正、最新價格與補查新聞，並非獨立資料來源；僅供研究參考。</p>
+    </div>
+  </section>
+
+  <div class="disc">▶ 免責聲明｜本頁由 TradingAgents 多 Agent 系統（OpenRouter 免費模型 NVIDIA Nemotron）自動生成，OBV 數據由輪替腳本依 Yahoo 日線計算，Claude 補充新聞與校正。僅供研究參考，不構成投資建議。<a href="index.html" style="color:var(--orange2)">← 返回輪替監控</a></div>
+
+  <footer>
+    <div class="fi">
+      <p>© 2026 · PAK600 戰略研究室 · FN · ROTATION WATCH · <a href="index.html" style="color:var(--orange2)">返回 index.html</a></p>
+      <p>TRADINGAGENTS + ANTHROPIC CLAUDE</p>
+    </div>
+  </footer>
+</div>
+<script data-goatcounter="https://pak600.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>

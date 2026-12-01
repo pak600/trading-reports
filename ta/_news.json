@@ -1,50 +1,50 @@
 [
   {
-    "date": "2026-11-27",
+    "date": "2026-11-30",
     "source": "Yahoo Finance",
-    "tag": "美股大盤 📈",
-    "title": "📈 黑色星期五美股收高，標普單週大漲 5.6%",
-    "summary": "11/27 提早收盤，標普 +1.60%、那指 +2.31%、SOX +4.69%，AI 與記憶體股領漲；標普單週約 +5.6%，為去年 4 月來最佳，但前一週曾重挫約 8%，仍在 200 日線下。",
-    "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-major-indexes-140450439.html"
+    "tag": "記憶體／SK 海力士 💾",
+    "title": "💾 SK 海力士盤中漲約 9%、美光漲 8%，記憶體股強彈",
+    "summary": "SK 海力士加倍每日庫藏股、南韓啟動市場穩定基金，美光同步大漲。KB 證券估 2027 年 HBM 將占 DRAM 晶圓 32%；黃仁勳 12/1、12/3 赴國會作證成下一個觀察點。",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/sk-hynix-jumps-9-micron-184845181.html"
   },
   {
-    "date": "2026-11-27",
-    "source": "Investing.com",
+    "date": "2026-11-30",
+    "source": "Motley Fool",
+    "tag": "美股大盤 📉",
+    "title": "📉 AI 股月底反彈，但標普、那指寫下 2008 年來最差 11 月",
+    "summary": "11/30 標普 +0.65%、那指 +1.45%，AI 與資安股領漲；但兩大指數仍創 2008 年以來最差 11 月。10 年期殖利率升至 4.94%，市場等待 12/4 非農。",
+    "url": "https://www.fool.com/coverage/stock-market-today/2026/11/30/stock-market-today-nov-30-ai-stocks-rebound-but-s-and-p-500-and-nasdaq-post-worst-november-since-2008/"
+  },
+  {
+    "date": "2026-11-30",
+    "source": "CNBC",
     "tag": "Fed／殖利率 🏦",
-    "title": "🏦 12 月升息機率約 99%，1 月再升息成焦點",
-    "summary": "CME FedWatch 顯示 12 月升息 1 碼機率約 99%、1 月再升約 60%；10 年期殖利率升至約 4.94%。核心 PCE 年增 3.3% 高於預期，長債與 AI 股仍受利率左右。",
-    "url": "https://www.investing.com/analysis/feds-december-rate-hike-is-priced-in-but-january-remains-uncertain-200692473"
+    "title": "🏦 11 月最後交易日美債殖利率漲跌互見，靜待就業數據",
+    "summary": "10 年期殖利率約 4.94%，市場聚焦 12/4 非農與 12/9 FOMC；預測市場顯示 12 月升息 1 碼機率約 95%、1 月再升約 69%。長債與高估值 AI 股仍受利率左右。",
+    "url": "https://www.cnbc.com/amp/2026/11/30/us-treasurys-bonds-yields.html"
   },
   {
-    "date": "2026-11-27",
-    "source": "TokenPost",
-    "tag": "SK 海力士 💾",
-    "title": "💾 關稅疑慮緩解，SK 海力士大漲 5.4%",
-    "summary": "美方擬對台課最高 15% 關稅但晶片擬豁免，SK 海力士收 ₩1,110,000（+5.41%）、KOSPI +4.34%，美光同日 +7.6%；但兩者仍在 50／200 日線之下，資金尚未確認回流。",
-    "url": "https://www.tokenpost.com/news/investing/63352"
+    "date": "2026-11-30",
+    "source": "FXStreet",
+    "tag": "黃金 GLD 🥇",
+    "title": "🥇 美元指數升至 20 個月高點，金價自 $3,700 回落",
+    "summary": "美元指數升至約 104.4 的 20 個月高點，加上 Fed 升息預期，現貨金價自 $3,700 附近回落，收約 $3,651（-0.48%）。強美元與高實質殖利率仍是黃金與 GLD 的主要壓力。",
+    "url": "https://www.fxstreet.com/news/gold-retreats-from-3-700-as-us-dollar-hits-20-month-high-202611301831"
   },
   {
-    "date": "2026-11-27",
-    "source": "24/7 Wall St",
-    "tag": "COHR 🔦",
-    "title": "🔦 光通訊股反彈，Coherent 單日漲 12%",
-    "summary": "光通訊股自 11/25 熱 PCE 引發的 AI 賣壓中反彈，Coherent 漲約 12%、Lumentum 與 AAOI 約 7%，無公司特定消息；AI 光通訊仍高度連動利率與輝達，需看量能延續。",
-    "url": "https://247wallst.com/investing/2026/11/27/coherent-jumps-12-as-optical-stocks-rebound-from-wednesdays-ai-selloff-applied-optoelectronics-and-lumentum-rise-7/"
+    "date": "2026-11-30",
+    "source": "24/7 Wall St.",
+    "tag": "AI 雲端 NBIS ☁️",
+    "title": "☁️ Nebius 漲 6%，但面臨那斯達克 100 剔除風險",
+    "summary": "AI 雲端股反彈，NBIS 盤中約 $95（+6%）。那斯達克 100 排名 11/30 收盤鎖定、12/11 公布、12/21 生效，NBIS 據報排名約第 134，若遭剔除恐引發被動資金賣壓。",
+    "url": "https://247wallst.com/investing/2026/11/30/nebius-and-coreweave-gain-6-despite-nasdaq-100-removal-risk-iren-surges-9/"
   },
   {
-    "date": "2026-11-26",
-    "source": "24/7 Wall St",
-    "tag": "NVDA 🖥️",
-    "title": "🖥️ 美國晶片新規衝擊亞洲 AI 資料中心貸款",
-    "summary": "11/19 生效的遠端算力新規讓多筆亞洲 AI 資料中心融資凍結或延後；輝達約 320 億美元新雲端合約仰賴夥伴取得融資，AI 基建資金鏈風險上升。",
-    "url": "https://247wallst.com/investing/2026/11/26/new-u-s-chip-rule-is-now-hitting-ai-data-center-loans-not-just-nvidia-chips/"
-  },
-  {
-    "date": "2026-11-25",
-    "source": "Yahoo Finance",
-    "tag": "AI 算力融資 💰",
-    "title": "💰 CoreWeave 傳籌組 45 億美元 GPU 擔保貸款",
-    "summary": "據彭博，CoreWeave 以 GPU 與 Meta 合約為擔保籌組 45 億美元貸款，初步利率 7–7.5%；但其 2031 年債券殖利率約 18%，GPU 資產化融資條件分化。",
-    "url": "https://finance.yahoo.com/technology/ai/articles/coreweave-bankers-reportedly-ready-4-210216828.html"
+    "date": "2026-11-30",
+    "source": "Investing.com",
+    "tag": "AAPL 🍎",
+    "title": "🍎 蘋果營運長高檔出售 11 萬股，套現約 3,880 萬美元",
+    "summary": "營運長於 11/25、11/27 各售 5.5 萬股，均價約 $349 與 $356。蘋果 11/27 創一年新高後，11/30 放量回落 1.27% 收 $354，OBV 呈價漲量虛背離。",
+    "url": "https://www.investing.com/news/insider-trading-news/apple-coo-sabih-khan-sells-388m-in-company-stock-93CH-5057143"
   }
 ]
