@@ -1,50 +1,50 @@
 [
   {
-    "date": "2026-11-30",
-    "source": "Yahoo Finance",
+    "date": "2026-12-01",
+    "source": "24/7 Wall St",
+    "tag": "美股大盤 📈",
+    "title": "📈 科技股領漲開啟 12 月，那指漲 1.4%、標普收 7,402",
+    "summary": "12/1 標普 +0.79%、那指 +1.4%，科技類股漲 2.3%；但 10 年期殖利率仍在 5% 附近，市場幾乎完全定價 12/9 升息一碼，成長股與長債同受利率壓制，後續看就業與 CPI。",
+    "url": "https://247wallst.com/cards/money-went-back-into-tech-to-start-december-the-nasdaq-adde-gspc-market-bell-01m8spsa1jb0336mm5955st2tv"
+  },
+  {
+    "date": "2026-12-01",
+    "source": "Fortune",
+    "tag": "TSLA／SPCX 🚀",
+    "title": "🚀 SpaceX 與特斯拉研議全股票合併，合併市值上看 3.8 兆美元",
+    "summary": "兩家公司各設特別委員會談判，市場預期由 SpaceX 收購特斯拉並給 20–25% 溢價，最快下月宣布，需特斯拉過半流通股同意。TSLA 收 7 月來新高，SPCX 股東則面臨增發稀釋。",
+    "url": "https://fortune.com/2026/12/01/tesla-spacex-merger-elon-musk-premium/"
+  },
+  {
+    "date": "2026-12-01",
+    "source": "24/7 Wall St",
+    "tag": "TSM 🏭",
+    "title": "🏭 新一輪關稅名單豁免台灣晶片，台積電 ADR 反彈",
+    "summary": "Section 301 產能過剩關稅涵蓋 14 個經濟體，台灣晶片不在其中，另依 Section 232 處理（配額外不超過 15%）。台積電 10 月營收年增 59.7%，關稅疑慮降低有助估值修復。",
+    "url": "https://247wallst.com/investing/2026/12/01/the-new-tariffs-spare-taiwans-chips-what-it-means-for-taiwan-semiconductor-and-apple-stock/"
+  },
+  {
+    "date": "2026-12-01",
+    "source": "TIKR",
     "tag": "記憶體／SK 海力士 💾",
-    "title": "💾 SK 海力士盤中漲約 9%、美光漲 8%，記憶體股強彈",
-    "summary": "SK 海力士加倍每日庫藏股、南韓啟動市場穩定基金，美光同步大漲。KB 證券估 2027 年 HBM 將占 DRAM 晶圓 32%；黃仁勳 12/1、12/3 赴國會作證成下一個觀察點。",
-    "url": "https://finance.yahoo.com/markets/stocks/articles/sk-hynix-jumps-9-micron-184845181.html"
+    "title": "💾 南韓 11 月晶片出口年增 265%，SK 海力士漲 5%、美光漲 6%",
+    "summary": "南韓 11 月晶片出口創 630 億美元紀錄，帶動記憶體股反彈；HBM4 大漲價傳聞未獲證實。高盛估 2028 年 DRAM 價格跌 19% 是 11 月重挫主因，美光 12 月中財報為驗證點。",
+    "url": "https://www.tikr.com/blog/sk-hynix-soars-5-micron-up-6-on-record-korean-chip-exports-and-hbm-pricing"
   },
   {
-    "date": "2026-11-30",
-    "source": "Motley Fool",
-    "tag": "美股大盤 📉",
-    "title": "📉 AI 股月底反彈，但標普、那指寫下 2008 年來最差 11 月",
-    "summary": "11/30 標普 +0.65%、那指 +1.45%，AI 與資安股領漲；但兩大指數仍創 2008 年以來最差 11 月。10 年期殖利率升至 4.94%，市場等待 12/4 非農。",
-    "url": "https://www.fool.com/coverage/stock-market-today/2026/11/30/stock-market-today-nov-30-ai-stocks-rebound-but-s-and-p-500-and-nasdaq-post-worst-november-since-2008/"
+    "date": "2026-12-01",
+    "source": "24/7 Wall St",
+    "tag": "AI 基建 ⚡",
+    "title": "⚡ 輝達 GTC 華府：規劃最高 5,000 億美元美國 AI 基建",
+    "summary": "輝達宣布在美國建置最高 5,000 億美元先進運算基礎設施，美光、台積電、康寧擴充美國產能，鴻海休士頓生產 Vera Rubin 機櫃、2027 年初出貨，對電力、光通訊與半導體供應鏈是需求面利多。",
+    "url": "https://247wallst.com/cards/money-went-back-into-tech-to-start-december-the-nasdaq-adde-gspc-market-bell-01m8spsa1jb0336mm5955st2tv"
   },
   {
-    "date": "2026-11-30",
-    "source": "CNBC",
-    "tag": "Fed／殖利率 🏦",
-    "title": "🏦 11 月最後交易日美債殖利率漲跌互見，靜待就業數據",
-    "summary": "10 年期殖利率約 4.94%，市場聚焦 12/4 非農與 12/9 FOMC；預測市場顯示 12 月升息 1 碼機率約 95%、1 月再升約 69%。長債與高估值 AI 股仍受利率左右。",
-    "url": "https://www.cnbc.com/amp/2026/11/30/us-treasurys-bonds-yields.html"
-  },
-  {
-    "date": "2026-11-30",
-    "source": "FXStreet",
-    "tag": "黃金 GLD 🥇",
-    "title": "🥇 美元指數升至 20 個月高點，金價自 $3,700 回落",
-    "summary": "美元指數升至約 104.4 的 20 個月高點，加上 Fed 升息預期，現貨金價自 $3,700 附近回落，收約 $3,651（-0.48%）。強美元與高實質殖利率仍是黃金與 GLD 的主要壓力。",
-    "url": "https://www.fxstreet.com/news/gold-retreats-from-3-700-as-us-dollar-hits-20-month-high-202611301831"
-  },
-  {
-    "date": "2026-11-30",
-    "source": "24/7 Wall St.",
-    "tag": "AI 雲端 NBIS ☁️",
-    "title": "☁️ Nebius 漲 6%，但面臨那斯達克 100 剔除風險",
-    "summary": "AI 雲端股反彈，NBIS 盤中約 $95（+6%）。那斯達克 100 排名 11/30 收盤鎖定、12/11 公布、12/21 生效，NBIS 據報排名約第 134，若遭剔除恐引發被動資金賣壓。",
-    "url": "https://247wallst.com/investing/2026/11/30/nebius-and-coreweave-gain-6-despite-nasdaq-100-removal-risk-iren-surges-9/"
-  },
-  {
-    "date": "2026-11-30",
-    "source": "Investing.com",
-    "tag": "AAPL 🍎",
-    "title": "🍎 蘋果營運長高檔出售 11 萬股，套現約 3,880 萬美元",
-    "summary": "營運長於 11/25、11/27 各售 5.5 萬股，均價約 $349 與 $356。蘋果 11/27 創一年新高後，11/30 放量回落 1.27% 收 $354，OBV 呈價漲量虛背離。",
-    "url": "https://www.investing.com/news/insider-trading-news/apple-coo-sabih-khan-sells-388m-in-company-stock-93CH-5057143"
+    "date": "2026-12-01",
+    "source": "USAGOLD",
+    "tag": "黃金 🥇",
+    "title": "🥇 金價回升至約 3,647 美元，WGC 指美元相對利差偏貴",
+    "summary": "金價連三個月下跌後反彈約 0.5%，世界黃金協會指美元相對利差已過度延伸；但美元指數近 20 個月高、Fed 升息幾乎確定，金價仍在 200 日線下，$3,500 支撐、$3,700 壓力。",
+    "url": "https://www.usagold.com/daily-precious-metals-market-report-december-1-2026/"
   }
 ]
