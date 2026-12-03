@@ -1,50 +1,50 @@
 [
   {
-    "date": "2026-12-01",
-    "source": "24/7 Wall St",
-    "tag": "美股大盤 📈",
-    "title": "📈 科技股領漲開啟 12 月，那指漲 1.4%、標普收 7,402",
-    "summary": "12/1 標普 +0.79%、那指 +1.4%，科技類股漲 2.3%；但 10 年期殖利率仍在 5% 附近，市場幾乎完全定價 12/9 升息一碼，成長股與長債同受利率壓制，後續看就業與 CPI。",
-    "url": "https://247wallst.com/cards/money-went-back-into-tech-to-start-december-the-nasdaq-adde-gspc-market-bell-01m8spsa1jb0336mm5955st2tv"
+    "date": "2026-12-02",
+    "source": "Yahoo Finance",
+    "tag": "Fed／殖利率 🏦",
+    "title": "🏦 Fed 下週升息一碼機率約九成，美債殖利率續攀升",
+    "summary": "CME FedWatch 顯示下週升息一碼機率約 90%、升兩碼升至 10%；10 年期殖利率約 5.07%、實質殖利率創 18 年高。長債與高估值 AI 成長股同受利率壓制，週五非農是下一關。",
+    "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-investors-mourn-warren-buffett-090503924.html"
+  },
+  {
+    "date": "2026-12-02",
+    "source": "Forbes",
+    "tag": "BRK-B 🏛️",
+    "title": "🏛️ 巴菲特辭世享壽 96 歲，波克夏股價反應平淡",
+    "summary": "巴菲特 12/1 辭世，BRK-B 盤前跌約 0.7%，收盤反小漲至 575.96 美元。Abel 早已接任執行長、Howard Buffett 9 月接任董事長，交接已完成，市場未見恐慌賣壓。",
+    "url": "https://www.forbes.com/sites/siladityaray/2026/12/02/berkshire-hathaway-shares-fall-in-premarket-after-warren-buffetts-death/"
+  },
+  {
+    "date": "2026-12-02",
+    "source": "Zacks",
+    "tag": "COHR 💡",
+    "title": "💡 Coherent 半年跌 36%，資料中心營收仍年增 79%",
+    "summary": "Coherent Q1 FY27 營收 23.7 億美元、年增 50%，資料中心與通訊占 82%；12/1 隨輝達擴大美國製造與董事買股大漲 9.6%。AI 光通訊需求強勁，但自由現金流仍深度為負。",
+    "url": "https://www.zacks.com/stock/news/3038912/cohr-stock-down-36-in-6-months-is-the-buying-opportunity-intact"
+  },
+  {
+    "date": "2026-12-02",
+    "source": "Zacks",
+    "tag": "VRT ⚡",
+    "title": "⚡ Vertiv 一個月跌 14%，Q3 有機訂單年增逾一倍",
+    "summary": "Vertiv 12/1 重申全年營收約 146.5 億美元、單日大漲 8.1%，Q3 有機訂單年增逾 100%。AI 電力需求未減，但前瞻本益比 21 倍高於產業，升息環境下評價承壓。",
+    "url": "https://www.zacks.com/stock/news/3038741/vertiv-drops-14-in-a-month-should-you-buy-the-stock-on-the-dip"
+  },
+  {
+    "date": "2026-12-02",
+    "source": "TradingKey",
+    "tag": "MU／記憶體 💾",
+    "title": "💾 美光 351.6 億美元庫藏股 12/9 生效，12/17 財報",
+    "summary": "美光庫藏股授權提高至 351.6 億美元、12/9 起可動用，12/17 公布財報；FQ1 指引營收 600–630 億美元。記憶體超級週期仍在，但股價一個月跌約兩成，與 SK 海力士資金流向分歧。",
+    "url": "https://www.tradingkey.com/analysis/stocks/us-stocks/262330844-micron-35-16b-buyback-takes-effect-dec-9-mu-buy-ahead-catalyst-tradingkey"
   },
   {
     "date": "2026-12-01",
-    "source": "Fortune",
-    "tag": "TSLA／SPCX 🚀",
-    "title": "🚀 SpaceX 與特斯拉研議全股票合併，合併市值上看 3.8 兆美元",
-    "summary": "兩家公司各設特別委員會談判，市場預期由 SpaceX 收購特斯拉並給 20–25% 溢價，最快下月宣布，需特斯拉過半流通股同意。TSLA 收 7 月來新高，SPCX 股東則面臨增發稀釋。",
-    "url": "https://fortune.com/2026/12/01/tesla-spacex-merger-elon-musk-premium/"
-  },
-  {
-    "date": "2026-12-01",
-    "source": "24/7 Wall St",
-    "tag": "TSM 🏭",
-    "title": "🏭 新一輪關稅名單豁免台灣晶片，台積電 ADR 反彈",
-    "summary": "Section 301 產能過剩關稅涵蓋 14 個經濟體，台灣晶片不在其中，另依 Section 232 處理（配額外不超過 15%）。台積電 10 月營收年增 59.7%，關稅疑慮降低有助估值修復。",
-    "url": "https://247wallst.com/investing/2026/12/01/the-new-tariffs-spare-taiwans-chips-what-it-means-for-taiwan-semiconductor-and-apple-stock/"
-  },
-  {
-    "date": "2026-12-01",
-    "source": "TIKR",
-    "tag": "記憶體／SK 海力士 💾",
-    "title": "💾 南韓 11 月晶片出口年增 265%，SK 海力士漲 5%、美光漲 6%",
-    "summary": "南韓 11 月晶片出口創 630 億美元紀錄，帶動記憶體股反彈；HBM4 大漲價傳聞未獲證實。高盛估 2028 年 DRAM 價格跌 19% 是 11 月重挫主因，美光 12 月中財報為驗證點。",
-    "url": "https://www.tikr.com/blog/sk-hynix-soars-5-micron-up-6-on-record-korean-chip-exports-and-hbm-pricing"
-  },
-  {
-    "date": "2026-12-01",
-    "source": "24/7 Wall St",
-    "tag": "AI 基建 ⚡",
-    "title": "⚡ 輝達 GTC 華府：規劃最高 5,000 億美元美國 AI 基建",
-    "summary": "輝達宣布在美國建置最高 5,000 億美元先進運算基礎設施，美光、台積電、康寧擴充美國產能，鴻海休士頓生產 Vera Rubin 機櫃、2027 年初出貨，對電力、光通訊與半導體供應鏈是需求面利多。",
-    "url": "https://247wallst.com/cards/money-went-back-into-tech-to-start-december-the-nasdaq-adde-gspc-market-bell-01m8spsa1jb0336mm5955st2tv"
-  },
-  {
-    "date": "2026-12-01",
-    "source": "USAGOLD",
-    "tag": "黃金 🥇",
-    "title": "🥇 金價回升至約 3,647 美元，WGC 指美元相對利差偏貴",
-    "summary": "金價連三個月下跌後反彈約 0.5%，世界黃金協會指美元相對利差已過度延伸；但美元指數近 20 個月高、Fed 升息幾乎確定，金價仍在 200 日線下，$3,500 支撐、$3,700 壓力。",
-    "url": "https://www.usagold.com/daily-precious-metals-market-report-december-1-2026/"
+    "source": "CNBC",
+    "tag": "NVDA 🟢",
+    "title": "🟢 黃仁勳眾院作證，議員批對國安風險「刻意視而不見」",
+    "summary": "復任執行長僅一週的黃仁勳赴眾議院作證，議員批評其對晶片國安風險視而不見，12/2 輝達收跌約 3% 至 151.72 美元。治理與出口監管疑慮仍是 AI 晶片龍頭的評價折價來源。",
+    "url": "https://www.cnbc.com/2026/12/01/jensen-huang-had-willful-blindness-on-chips-and-national-security-gop-rep-says-after-nvidia-ceo-testimony.html"
   }
 ]
