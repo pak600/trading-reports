@@ -1,50 +1,50 @@
 [
   {
-    "date": "2026-12-02",
+    "date": "2026-12-03",
+    "source": "Reuters／Investing.com",
+    "tag": "GEV ⚡",
+    "title": "⚡ GE Vernova：2027 年積壓訂單將逾 2,500 億美元",
+    "summary": "執行長上修第四季燃氣渦輪合約至 15–20 GW，2027 年底前簽約至少 150 GW；能源許可法案即將簽署，股價盤中大漲 6%。AI 用電需求持續推升電力設備訂單。",
+    "url": "https://investing.com/news/stock-market-news/ge-vernova-sees-backlog-topping-250-billion-in-2027-ceo-says-5064949"
+  },
+  {
+    "date": "2026-12-03",
+    "source": "Motley Fool",
+    "tag": "AI 軟體 🤖",
+    "title": "🤖 AI 交易轉向：資安股大漲、AI 軟體股重挫",
+    "summary": "12/3 Palo Alto 大漲逾 15%，Salesforce 跌逾 9%、C3.ai 重挫逾 26%，輝達執行長出席國會。資金在 AI 族群內快速輪動，AI 軟體股的營收兌現受到更嚴格檢視。",
+    "url": "https://www.fool.com/coverage/stock-market-today/2026/12/03/stock-market-today-dec-3-wall-street-s-ai-trade-takes-a-turn-as-cybersecurity-stocks-surge-and-nvidia-ceo-faces-congress/"
+  },
+  {
+    "date": "2026-12-03",
     "source": "Yahoo Finance",
-    "tag": "Fed／殖利率 🏦",
-    "title": "🏦 Fed 下週升息一碼機率約九成，美債殖利率續攀升",
-    "summary": "CME FedWatch 顯示下週升息一碼機率約 90%、升兩碼升至 10%；10 年期殖利率約 5.07%、實質殖利率創 18 年高。長債與高估值 AI 成長股同受利率壓制，週五非農是下一關。",
-    "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-investors-mourn-warren-buffett-090503924.html"
-  },
-  {
-    "date": "2026-12-02",
-    "source": "Forbes",
-    "tag": "BRK-B 🏛️",
-    "title": "🏛️ 巴菲特辭世享壽 96 歲，波克夏股價反應平淡",
-    "summary": "巴菲特 12/1 辭世，BRK-B 盤前跌約 0.7%，收盤反小漲至 575.96 美元。Abel 早已接任執行長、Howard Buffett 9 月接任董事長，交接已完成，市場未見恐慌賣壓。",
-    "url": "https://www.forbes.com/sites/siladityaray/2026/12/02/berkshire-hathaway-shares-fall-in-premarket-after-warren-buffetts-death/"
-  },
-  {
-    "date": "2026-12-02",
-    "source": "Zacks",
-    "tag": "COHR 💡",
-    "title": "💡 Coherent 半年跌 36%，資料中心營收仍年增 79%",
-    "summary": "Coherent Q1 FY27 營收 23.7 億美元、年增 50%，資料中心與通訊占 82%；12/1 隨輝達擴大美國製造與董事買股大漲 9.6%。AI 光通訊需求強勁，但自由現金流仍深度為負。",
-    "url": "https://www.zacks.com/stock/news/3038912/cohr-stock-down-36-in-6-months-is-the-buying-opportunity-intact"
-  },
-  {
-    "date": "2026-12-02",
-    "source": "Zacks",
-    "tag": "VRT ⚡",
-    "title": "⚡ Vertiv 一個月跌 14%，Q3 有機訂單年增逾一倍",
-    "summary": "Vertiv 12/1 重申全年營收約 146.5 億美元、單日大漲 8.1%，Q3 有機訂單年增逾 100%。AI 電力需求未減，但前瞻本益比 21 倍高於產業，升息環境下評價承壓。",
-    "url": "https://www.zacks.com/stock/news/3038741/vertiv-drops-14-in-a-month-should-you-buy-the-stock-on-the-dip"
-  },
-  {
-    "date": "2026-12-02",
-    "source": "TradingKey",
-    "tag": "MU／記憶體 💾",
-    "title": "💾 美光 351.6 億美元庫藏股 12/9 生效，12/17 財報",
-    "summary": "美光庫藏股授權提高至 351.6 億美元、12/9 起可動用，12/17 公布財報；FQ1 指引營收 600–630 億美元。記憶體超級週期仍在，但股價一個月跌約兩成，與 SK 海力士資金流向分歧。",
-    "url": "https://www.tradingkey.com/analysis/stocks/us-stocks/262330844-micron-35-16b-buyback-takes-effect-dec-9-mu-buy-ahead-catalyst-tradingkey"
+    "tag": "Fed／就業 🏦",
+    "title": "🏦 11 月 ADP 就業僅增 7.6 萬，仍定價 12 月升息",
+    "summary": "ADP 11 月民間就業僅增 7.6 萬、10 月下修至 6.7 萬，就業明顯降溫，但交易員仍定價 12/9 升息一碼。就業轉弱與通膨黏性拉鋸，是長債與高估值成長股的關鍵變數。",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-news-dec-3-081400488.html"
   },
   {
     "date": "2026-12-01",
-    "source": "CNBC",
-    "tag": "NVDA 🟢",
-    "title": "🟢 黃仁勳眾院作證，議員批對國安風險「刻意視而不見」",
-    "summary": "復任執行長僅一週的黃仁勳赴眾議院作證，議員批評其對晶片國安風險視而不見，12/2 輝達收跌約 3% 至 151.72 美元。治理與出口監管疑慮仍是 AI 晶片龍頭的評價折價來源。",
-    "url": "https://www.cnbc.com/2026/12/01/jensen-huang-had-willful-blindness-on-chips-and-national-security-gop-rep-says-after-nvidia-ceo-testimony.html"
+    "source": "Reuters／OilPrice",
+    "tag": "黃金 GLD 🥇",
+    "title": "🥇 金價 11 月跌 6.4%，連三個月收黑",
+    "summary": "美元升至近 20 個月高、12 月升息機率約 94%，金價 11 月重挫 6.4%、連三個月下跌，現貨約 3,629 美元；12/3 單日反彈約 2.8%。強美元與高實質利率壓制黃金。",
+    "url": "https://oilprice.com/Metals/Commodities/Gold-Posts-a-Third-Straight-Monthly-Loss-as-a-December-Fed-Hike-Looms.amp.html"
+  },
+  {
+    "date": "2026-12-01",
+    "source": "Stocktwits（引述 Morningstar）",
+    "tag": "記憶體／SK 海力士 💾",
+    "title": "💾 記憶體股 11 月回檔，分析師偏好 SK 海力士",
+    "summary": "11 月美光約跌 22%、SK 海力士美股跌 15%。Morningstar 預估記憶體現貨價 2028 年見頂、約為 2024 年 7–8 倍，之後恐大幅回落；HBM 仍緊，週期高點時點成估值焦點。",
+    "url": "https://stocktwits.com/news-articles/markets/equity/mu-sndk-skhy-analyst-favors-sk-hynix-memory-prices-climb-2028-peak/cNP6Rv4R986"
+  },
+  {
+    "date": "2026-11-30",
+    "source": "MarketWatch",
+    "tag": "殖利率 📈",
+    "title": "📈 債市押注 Fed 12 月後持續升息",
+    "summary": "2 年期殖利率一度升至 4.77%，FedWatch 顯示市場傾向至明年 3 月共升息三次、利率達 4.50–4.75%。科技股賣壓曾讓三大指數進入修正，長債與高估值股同受利率壓制。",
+    "url": "https://www.morningstar.com/news/marketwatch/2026113055/bond-traders-are-betting-on-more-fed-rate-hikes-beyond-december"
   }
 ]
