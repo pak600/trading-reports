@@ -1,50 +1,42 @@
 [
   {
-    "date": "2026-12-03",
-    "source": "Reuters／Investing.com",
-    "tag": "GEV ⚡",
-    "title": "⚡ GE Vernova：2027 年積壓訂單將逾 2,500 億美元",
-    "summary": "執行長上修第四季燃氣渦輪合約至 15–20 GW，2027 年底前簽約至少 150 GW；能源許可法案即將簽署，股價盤中大漲 6%。AI 用電需求持續推升電力設備訂單。",
-    "url": "https://investing.com/news/stock-market-news/ge-vernova-sees-backlog-topping-250-billion-in-2027-ceo-says-5064949"
+    "date": "2026-12-04",
+    "source": "Yahoo Finance",
+    "tag": "AI 晶片 🤖",
+    "title": "🤖 OpenAI 營收不如預期，AI 晶片股重挫、那指跌 2.4%",
+    "summary": "WSJ 報導 OpenAI 年化營收約 500 億美元、低於內部目標約 20%，引發 AI 資本支出疑慮；NVDA 收跌 7.8%。11 月非農意外減少 6,000 人，AI 光通訊與電力股同步承壓。",
+    "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-november-jobs-report-140951828.html"
+  },
+  {
+    "date": "2026-12-04",
+    "source": "Motley Fool",
+    "tag": "半導體 💾",
+    "title": "💾 Nvidia、AMD 盤中跌逾 8%，半導體領跌",
+    "summary": "12/4 盤中 AMD 一度 -8.4%、NVDA -8.2%，市場消化 OpenAI 營收缺口與疲弱就業數據。台積電、格羅方德等代工股同步走弱，AI 供應鏈短線評價承壓。",
+    "url": "https://www.fool.com/coverage/stock-market-today/2026/12/04/stock-market-midday-dec-4-nasdaq-plunges-nearly-2-as-nvidia-and-amd-lead-ai-sell-off/"
+  },
+  {
+    "date": "2026-12-04",
+    "source": "24/7 Wall St.",
+    "tag": "ANT 🧠",
+    "title": "🧠 Anthropic 創上市新高，快速納入 Nasdaq-100",
+    "summary": "Anthropic 12/3 收 121.04 美元創新高，將於 12/21 開盤前納入 Nasdaq-100，J.P. Morgan 估計被動買盤約 127 億美元；後續需留意解禁供給與生效後量價。",
+    "url": "https://247wallst.com/investing/2026/12/04/anthropic-stock-hits-a-record-as-it-gets-fast-tracked-into-the-nasdaq-100/"
   },
   {
     "date": "2026-12-03",
     "source": "Motley Fool",
-    "tag": "AI 軟體 🤖",
-    "title": "🤖 AI 交易轉向：資安股大漲、AI 軟體股重挫",
-    "summary": "12/3 Palo Alto 大漲逾 15%，Salesforce 跌逾 9%、C3.ai 重挫逾 26%，輝達執行長出席國會。資金在 AI 族群內快速輪動，AI 軟體股的營收兌現受到更嚴格檢視。",
-    "url": "https://www.fool.com/coverage/stock-market-today/2026/12/03/stock-market-today-dec-3-wall-street-s-ai-trade-takes-a-turn-as-cybersecurity-stocks-surge-and-nvidia-ceo-faces-congress/"
+    "tag": "Fed 🏦",
+    "title": "🏦 12/9 Fed 升息幾成定局，市場關注後續路徑",
+    "summary": "12/9 FOMC 升息幾乎確定，真正影響股市的是會後對 2027 年升息路徑的指引。10 年期殖利率約 5%，長天期公債、高槓桿公用事業與高估值 AI 股評價持續承壓。",
+    "url": "https://www.fool.com/investing/2026/12/03/a-dec-9-fed-rate-hike-looks-almost-certain-heres-what-could-still-surprise-stock-investors/"
   },
   {
     "date": "2026-12-03",
     "source": "Yahoo Finance",
-    "tag": "Fed／就業 🏦",
-    "title": "🏦 11 月 ADP 就業僅增 7.6 萬，仍定價 12 月升息",
-    "summary": "ADP 11 月民間就業僅增 7.6 萬、10 月下修至 6.7 萬，就業明顯降溫，但交易員仍定價 12/9 升息一碼。就業轉弱與通膨黏性拉鋸，是長債與高估值成長股的關鍵變數。",
-    "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-news-dec-3-081400488.html"
-  },
-  {
-    "date": "2026-12-01",
-    "source": "Reuters／OilPrice",
-    "tag": "黃金 GLD 🥇",
-    "title": "🥇 金價 11 月跌 6.4%，連三個月收黑",
-    "summary": "美元升至近 20 個月高、12 月升息機率約 94%，金價 11 月重挫 6.4%、連三個月下跌，現貨約 3,629 美元；12/3 單日反彈約 2.8%。強美元與高實質利率壓制黃金。",
-    "url": "https://oilprice.com/Metals/Commodities/Gold-Posts-a-Third-Straight-Monthly-Loss-as-a-December-Fed-Hike-Looms.amp.html"
-  },
-  {
-    "date": "2026-12-01",
-    "source": "Stocktwits（引述 Morningstar）",
-    "tag": "記憶體／SK 海力士 💾",
-    "title": "💾 記憶體股 11 月回檔，分析師偏好 SK 海力士",
-    "summary": "11 月美光約跌 22%、SK 海力士美股跌 15%。Morningstar 預估記憶體現貨價 2028 年見頂、約為 2024 年 7–8 倍，之後恐大幅回落；HBM 仍緊，週期高點時點成估值焦點。",
-    "url": "https://stocktwits.com/news-articles/markets/equity/mu-sndk-skhy-analyst-favors-sk-hynix-memory-prices-climb-2028-peak/cNP6Rv4R986"
-  },
-  {
-    "date": "2026-11-30",
-    "source": "MarketWatch",
-    "tag": "殖利率 📈",
-    "title": "📈 債市押注 Fed 12 月後持續升息",
-    "summary": "2 年期殖利率一度升至 4.77%，FedWatch 顯示市場傾向至明年 3 月共升息三次、利率達 4.50–4.75%。科技股賣壓曾讓三大指數進入修正，長債與高估值股同受利率壓制。",
-    "url": "https://www.morningstar.com/news/marketwatch/2026113055/bond-traders-are-betting-on-more-fed-rate-hikes-beyond-december"
+    "tag": "記憶體 SK 海力士 📈",
+    "title": "📈 美光、SK 海力士同步漲 5%，SanDisk 大漲 11%",
+    "summary": "12/3 記憶體族群走強，美光與 SK 海力士各漲約 5%、SanDisk 漲 11%，HBM 與 NAND 漲價題材仍有資金追捧；隔日 AI 晶片賣壓能否守住漲幅，是觀察 AI 硬體資金的指標。",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/jim-cramer-picks-micron-over-201129552.html"
   }
 ]
