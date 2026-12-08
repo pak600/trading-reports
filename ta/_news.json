@@ -1,42 +1,50 @@
 [
   {
-    "date": "2026-12-04",
+    "date": "2026-12-07",
     "source": "Yahoo Finance",
-    "tag": "AI 晶片 🤖",
-    "title": "🤖 OpenAI 營收不如預期，AI 晶片股重挫、那指跌 2.4%",
-    "summary": "WSJ 報導 OpenAI 年化營收約 500 億美元、低於內部目標約 20%，引發 AI 資本支出疑慮；NVDA 收跌 7.8%。11 月非農意外減少 6,000 人，AI 光通訊與電力股同步承壓。",
-    "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-november-jobs-report-140951828.html"
+    "tag": "總體 🏦",
+    "title": "🏦 FOMC 週三升息幾成定局，10 年期殖利率守 5%",
+    "summary": "市場完全定價 Warsh 主持的 12 月會議升息一碼，週四公布 CPI。10 年期殖利率約 5.00%，高利率同時壓抑長債與高本益比 AI 股，S&P 500 週一跌 1.0%。",
+    "url": "https://finance.yahoo.com/markets/live/stock-market-today-nasdaq-sp-500-and-dow-slide-as-chip-stocks-fall-bitcoin-stabilizes-163018137.html"
   },
   {
-    "date": "2026-12-04",
-    "source": "Motley Fool",
-    "tag": "半導體 💾",
-    "title": "💾 Nvidia、AMD 盤中跌逾 8%，半導體領跌",
-    "summary": "12/4 盤中 AMD 一度 -8.4%、NVDA -8.2%，市場消化 OpenAI 營收缺口與疲弱就業數據。台積電、格羅方德等代工股同步走弱，AI 供應鏈短線評價承壓。",
-    "url": "https://www.fool.com/coverage/stock-market-today/2026/12/04/stock-market-midday-dec-4-nasdaq-plunges-nearly-2-as-nvidia-and-amd-lead-ai-sell-off/"
+    "date": "2026-12-07",
+    "source": "Longbridge",
+    "tag": "NVDA 🤖",
+    "title": "🤖 輝達內控重大缺失延遲 10-Q，費半重挫 3.96%",
+    "summary": "輝達因內控「重大缺失」延遲提交季報，收跌 5.7% 至 130.87 美元、一個月約跌三成；Citi 目標價降至 190 美元。AI 供應鏈全面承壓。",
+    "url": "https://longbridge.com/en/news/307997757"
   },
   {
-    "date": "2026-12-04",
-    "source": "24/7 Wall St.",
-    "tag": "ANT 🧠",
-    "title": "🧠 Anthropic 創上市新高，快速納入 Nasdaq-100",
-    "summary": "Anthropic 12/3 收 121.04 美元創新高，將於 12/21 開盤前納入 Nasdaq-100，J.P. Morgan 估計被動買盤約 127 億美元；後續需留意解禁供給與生效後量價。",
-    "url": "https://247wallst.com/investing/2026/12/04/anthropic-stock-hits-a-record-as-it-gets-fast-tracked-into-the-nasdaq-100/"
-  },
-  {
-    "date": "2026-12-03",
-    "source": "Motley Fool",
-    "tag": "Fed 🏦",
-    "title": "🏦 12/9 Fed 升息幾成定局，市場關注後續路徑",
-    "summary": "12/9 FOMC 升息幾乎確定，真正影響股市的是會後對 2027 年升息路徑的指引。10 年期殖利率約 5%，長天期公債、高槓桿公用事業與高估值 AI 股評價持續承壓。",
-    "url": "https://www.fool.com/investing/2026/12/03/a-dec-9-fed-rate-hike-looks-almost-certain-heres-what-could-still-surprise-stock-investors/"
-  },
-  {
-    "date": "2026-12-03",
+    "date": "2026-12-07",
     "source": "Yahoo Finance",
-    "tag": "記憶體 SK 海力士 📈",
-    "title": "📈 美光、SK 海力士同步漲 5%，SanDisk 大漲 11%",
-    "summary": "12/3 記憶體族群走強，美光與 SK 海力士各漲約 5%、SanDisk 漲 11%，HBM 與 NAND 漲價題材仍有資金追捧；隔日 AI 晶片賣壓能否守住漲幅，是觀察 AI 硬體資金的指標。",
-    "url": "https://finance.yahoo.com/markets/stocks/articles/jim-cramer-picks-micron-over-201129552.html"
+    "tag": "MU 💾",
+    "title": "💾 Bernstein 下調美光至中性，目標價砍至 760 美元",
+    "summary": "Bernstein 將美光降至與大盤一致，目標價由 1,300 降至 760 美元，指中國雲端業者砍單。美光跌約 7%，12/17 財報為記憶體報價關鍵驗證。",
+    "url": "https://finance.yahoo.com/markets/article/nvidia-leads-chip-stocks-lower-micron-gets-a-downgrade-132823818.html"
+  },
+  {
+    "date": "2026-12-07",
+    "source": "Investing.com",
+    "tag": "VRT ⚡",
+    "title": "⚡ Vertiv 跌 8%，Jefferies、BMO 同日下修目標價",
+    "summary": "輝達內控事件拖累 AI 基建股，Vertiv 收 174.77 美元、跌約 9%。Jefferies、BMO、JPMorgan 同日下修目標價，公司 12/1 才重申全年財測。",
+    "url": "https://ca.investing.com/news/stock-market-news/why-is-vertiv-stock-sliding-today-93CH-4999744"
+  },
+  {
+    "date": "2026-12-07",
+    "source": "Eli Lilly IR",
+    "tag": "LLY 💊",
+    "title": "💊 禮來 retatrutide 頭對頭減重 25.7%，勝過 Zepbound",
+    "summary": "TRIUMPH-5 試驗中 retatrutide 80 週減重 25.7%，Zepbound 為 20.3%，但停藥率約為兩倍。禮來收 1,428.54 美元，資金面仍屬追蹤標的最強。",
+    "url": "https://investor.lilly.com/news-releases/news-release-details/lillys-retatrutide-first-therapy-deliver-superior-weight-loss-vs"
+  },
+  {
+    "date": "2026-12-07",
+    "source": "財經日報",
+    "tag": "SK 海力士 💾",
+    "title": "💾 SK 海力士收 123.4 萬韓元，跌 1.52%",
+    "summary": "SK 海力士 12/7 收 1,234,000 韓元。公司 11 月底將每日回購量加倍、9 月底淨現金約 99 兆韓元，但美股記憶體股當晚重挫，首爾盤恐續承壓。",
+    "url": "https://news.jkn.co.kr/post/1149444"
   }
 ]
