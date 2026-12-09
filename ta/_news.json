@@ -1,50 +1,50 @@
 [
   {
-    "date": "2026-12-07",
+    "date": "2026-12-08",
     "source": "Yahoo Finance",
     "tag": "總體 🏦",
-    "title": "🏦 FOMC 週三升息幾成定局，10 年期殖利率守 5%",
-    "summary": "市場完全定價 Warsh 主持的 12 月會議升息一碼，週四公布 CPI。10 年期殖利率約 5.00%，高利率同時壓抑長債與高本益比 AI 股，S&P 500 週一跌 1.0%。",
-    "url": "https://finance.yahoo.com/markets/live/stock-market-today-nasdaq-sp-500-and-dow-slide-as-chip-stocks-fall-bitcoin-stabilizes-163018137.html"
+    "title": "🏦 美股反彈收高，Fed 週三升息一碼近乎確定",
+    "summary": "S&P 500 收 7,257（+0.48%）、Nasdaq +0.84%；10 年期殖利率守 5.00%，12/9 升息近乎確定。高利率同時壓抑長債與高本益比 AI 股，週四 CPI 為下一關。",
+    "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-dec-8-dow-sp-500-nasdaq-091431911.html"
   },
   {
-    "date": "2026-12-07",
-    "source": "Longbridge",
-    "tag": "NVDA 🤖",
-    "title": "🤖 輝達內控重大缺失延遲 10-Q，費半重挫 3.96%",
-    "summary": "輝達因內控「重大缺失」延遲提交季報，收跌 5.7% 至 130.87 美元、一個月約跌三成；Citi 目標價降至 190 美元。AI 供應鏈全面承壓。",
-    "url": "https://longbridge.com/en/news/307997757"
+    "date": "2026-12-08",
+    "source": "Kitco",
+    "tag": "GLD 🥇",
+    "title": "🥇 金價回落至 3,756 美元，靜待 Fed 與 CPI",
+    "summary": "現貨金價跌 0.64% 至約 3,756 美元，美元指數約 104.7、10 年期殖利率近 5%，一碼升息約 95% 定價。高實質利率與強美元仍是黃金 ETF 資金外流主因。",
+    "url": "https://www.kitco.com/news/article/2026-12-08/gold-silver-retreat-ahead-fed-decision-wall-street-rebounds-kitco-pm-report"
   },
   {
-    "date": "2026-12-07",
+    "date": "2026-12-08",
     "source": "Yahoo Finance",
-    "tag": "MU 💾",
-    "title": "💾 Bernstein 下調美光至中性，目標價砍至 760 美元",
-    "summary": "Bernstein 將美光降至與大盤一致，目標價由 1,300 降至 760 美元，指中國雲端業者砍單。美光跌約 7%，12/17 財報為記憶體報價關鍵驗證。",
-    "url": "https://finance.yahoo.com/markets/article/nvidia-leads-chip-stocks-lower-micron-gets-a-downgrade-132823818.html"
+    "tag": "半導體 💾",
+    "title": "💾 輝達四連跌約 16%，Stifel 砍美光目標價三成",
+    "summary": "輝達收平盤附近，結束四日約 16% 跌勢；Stifel 將美光目標價下調 33% 至 1,000 美元。AI 晶片與記憶體估值重估，SK 海力士等 HBM 供應鏈同受牽動。",
+    "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-dec-8-dow-sp-500-nasdaq-091431911.html"
   },
   {
-    "date": "2026-12-07",
-    "source": "Investing.com",
-    "tag": "VRT ⚡",
-    "title": "⚡ Vertiv 跌 8%，Jefferies、BMO 同日下修目標價",
-    "summary": "輝達內控事件拖累 AI 基建股，Vertiv 收 174.77 美元、跌約 9%。Jefferies、BMO、JPMorgan 同日下修目標價，公司 12/1 才重申全年財測。",
-    "url": "https://ca.investing.com/news/stock-market-news/why-is-vertiv-stock-sliding-today-93CH-4999744"
+    "date": "2026-12-08",
+    "source": "Yahoo Finance",
+    "tag": "NVDA 🤖",
+    "title": "🤖 輝達延遲季報重挫 5.7%，Nasdaq 跌 1.5%",
+    "summary": "12/7 輝達因內控問題延遲提交季報、大跌約 5.7%，拖累 Nasdaq 跌 1.5%、VIX 升至 23。科技與工業類股領跌，AI 光通訊與電力基建供應鏈同步承壓。",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-news-dec-8-132700991.html"
   },
   {
-    "date": "2026-12-07",
-    "source": "Eli Lilly IR",
-    "tag": "LLY 💊",
-    "title": "💊 禮來 retatrutide 頭對頭減重 25.7%，勝過 Zepbound",
-    "summary": "TRIUMPH-5 試驗中 retatrutide 80 週減重 25.7%，Zepbound 為 20.3%，但停藥率約為兩倍。禮來收 1,428.54 美元，資金面仍屬追蹤標的最強。",
-    "url": "https://investor.lilly.com/news-releases/news-release-details/lillys-retatrutide-first-therapy-deliver-superior-weight-loss-vs"
+    "date": "2026-12-08",
+    "source": "Yahoo Finance",
+    "tag": "AAPL 🍎",
+    "title": "🍎 蘋果傳 2027 年推桌上型機器人顯示器",
+    "summary": "Bloomberg 報導蘋果計畫 2027 年推出桌上型機器人顯示裝置，股價走向盤中高點。新產品線支撐硬體成長敘事，但前瞻本益比逾 33 倍，仍待毛利率驗證。",
+    "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-dec-8-dow-sp-500-nasdaq-091431911.html"
   },
   {
-    "date": "2026-12-07",
-    "source": "財經日報",
-    "tag": "SK 海力士 💾",
-    "title": "💾 SK 海力士收 123.4 萬韓元，跌 1.52%",
-    "summary": "SK 海力士 12/7 收 1,234,000 韓元。公司 11 月底將每日回購量加倍、9 月底淨現金約 99 兆韓元，但美股記憶體股當晚重挫，首爾盤恐續承壓。",
-    "url": "https://news.jkn.co.kr/post/1149444"
+    "date": "2026-12-05",
+    "source": "Bloomberg Tax",
+    "tag": "NVDA ⚠️",
+    "title": "⚠️ 輝達揭露內控重大缺失，季報延後申報",
+    "summary": "輝達未如期提交 10-Q，揭露與高層利益衝突揭露相關的內控重大缺失。財報可信度疑慮使 AI 龍頭估值溢價下修，並牽動整條算力供應鏈的資金流向。",
+    "url": "https://news.bloombergtax.com/financial-accounting/nvidia-to-delay-sec-report-in-wake-of-jensen-huang-scandal"
   }
 ]
