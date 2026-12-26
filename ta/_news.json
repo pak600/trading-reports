@@ -1,50 +1,50 @@
 [
   {
-    "date": "2026-12-10",
-    "source": "CNBC",
-    "tag": "總體 📉",
-    "title": "📉 AI 融資疑慮加升息預期，美股單日重挫近 3%",
-    "summary": "S&P 500 跌 2.91%、Nasdaq 跌 3.03%、費半跌 4.69%。CPI 偏軟仍未扭轉升息預期，加上 Nscale 暫停資料中心工程，AI 基建、半導體與電力股全面承壓。",
-    "url": "https://www.cnbc.com/2026/12/09/stock-market-today-live-updates.html"
+    "date": "2026-12-24",
+    "source": "AAP／CommBank",
+    "tag": "半導體 🔌",
+    "title": "🔌 美中貿易休兵延長半年，晶片股聖誕前反彈",
+    "summary": "美國財長宣布美中貿易休兵延長六個月至 2027 年 7 月 10 日，晶片股尾盤走強。對半導體與記憶體族群而言，出口與關稅不確定性暫時降溫，但高殖利率仍壓抑估值。",
+    "url": "https://www.commbank.com.au/articles/newsroom/2026/12/chip-stocks-rebound-lift-wall-street.html"
   },
   {
-    "date": "2026-12-10",
-    "source": "TSMC（SEC 6-K）",
-    "tag": "TSM 🔬",
-    "title": "🔬 台積電 11 月營收年增 63.5%，ADR 仍跌 4.7%",
-    "summary": "台積電 11 月營收 5,619 億新台幣，年增 63.5%、月減 4.3%，1–11 月年增 45.3%。業績持續創高，股價卻隨半導體賣壓下跌，目前由資金面主導。",
-    "url": "https://www.sec.gov/Archives/edgar/data/0001046179/000104617926000870/tsm-revenue20261210.htm"
+    "date": "2026-12-23",
+    "source": "TheStreet Pro",
+    "tag": "總體 🏛️",
+    "title": "🏛️ 核心 PCE 偏熱，10 年期殖利率仍站 5.02%",
+    "summary": "S&P 500 漲 0.8% 收 7,378，但核心 PCE 高於預期，10 年期 5.02%、30 年期 5.41% 居高不下。Fed 已升息並暗示明年再升，長債與 AI 成長股同受利率壓力。",
+    "url": "https://pro.thestreet.com/market-commentary/sp-500-heads-into-the-santa-rally-window-at-a-three-week-high"
   },
   {
-    "date": "2026-12-10",
-    "source": "Benzinga",
-    "tag": "ANT 🤖",
-    "title": "🤖 Evercore、Rosenblatt 首評看多 Anthropic",
-    "summary": "Evercore ISI 首評優於大盤、目標價 160 美元，Rosenblatt 首評買進、目標價 145 美元；股價收盤隨大盤跌 1.9% 至 116.20 美元，12/15 另有鎖定股解禁。",
-    "url": "https://www.benzinga.com/trading-ideas/movers/26/12/64041064/anthropic-stock-rises-as-rosenblatt-initiates-coverage-with-buy-rating"
+    "date": "2026-12-23",
+    "source": "24/7 Wall St.",
+    "tag": "VST ⚡",
+    "title": "⚡ 美銀上調 Vistra 目標價至 215 美元",
+    "summary": "Vistra 收 148.22 美元，美銀新目標價隱含約 45% 上檔。公司持續與超大規模業者簽長期供電合約，但德州電網移出 18 個大型負載，AI 電力需求兌現時程仍是關鍵變數。",
+    "url": "https://247wallst.com/investing/2026/12/23/vistra-is-down-8-in-2026-bank-of-america-predicts-45-returns-in-the-next-year/"
   },
   {
-    "date": "2026-12-10",
-    "source": "Babypips",
-    "tag": "GLD 🥇",
-    "title": "🥇 升息預期推升美元，金價單日下跌 3.4%",
-    "summary": "Fed 升息隔日，市場仍押注 2027 年再升息，美元指數漲 1.1%，金價跌 3.4%。實質利率與美元同步走強，對黃金短線形成雙重壓力。",
-    "url": "https://www.babypips.com/news/daily-financial-forex-market-recap-2026-12-10"
+    "date": "2026-12-23",
+    "source": "FinanceFeeds",
+    "tag": "MU 💾",
+    "title": "💾 美光收 773.92 美元，AI 晶片出口法案待簽",
+    "summary": "美光 12/22 跌 3.3%，因國會將 AI 晶片出口法案送交總統，總統未表態是否簽署。財報營收年增 366%、指引 680 億美元，但季增放緩與毛利率持平讓記憶體股財報後回落。",
+    "url": "https://financefeeds.com/micron-mu-stock-774-wednesday-trump-weighs-chip-export-bill-bull-860-bear-743/"
   },
   {
-    "date": "2026-12-09",
-    "source": "Seeking Alpha",
-    "tag": "總體 🏦",
-    "title": "🏦 Fed 全票升息至 4–4.25%，2027 年再升兩碼",
-    "summary": "聯準會 12-0 全票升息一碼，中位數預估 2027 年底利率 4.6%。10 年期殖利率當日反而回落至約 4.96%，長債與成長股對利率路徑仍高度敏感。",
-    "url": "https://seekingalpha.com/article/4976555-feds-interest-rate-decision-december-9-2026"
+    "date": "2026-12-22",
+    "source": "24/7 Wall St.",
+    "tag": "黃金 🥇",
+    "title": "🥇 實質殖利率升至 2.9%，金價跌破 3,600 美元",
+    "summary": "10 年期實質殖利率升至約 2.9%，美元指數逼近 21 個月高點，金價一度跌破每盎司 3,600 美元，2026 年恐為 2013 年以來最差一年。GLD 長線仍漲，但短期受 Fed 升息壓制。",
+    "url": "https://247wallst.com/investing/2026/12/22/gold-prices-today-what-investors-need-to-know-about-golds-latest-move-4/"
   },
   {
-    "date": "2026-12-07",
-    "source": "Motley Fool",
-    "tag": "GEV ⚡",
-    "title": "⚡ JPMorgan 降評 GE Vernova，AI 電力股承壓",
-    "summary": "JPMorgan 認為 AI 資本支出將見頂放緩，下調 GE Vernova 評等。GEV 12/10 再跌 6.7% 至 691.76 美元，自高點回撤逾四成，電力基建估值面臨重新檢視。",
-    "url": "https://fool.com/investing/2026/12/07/why-ge-vernova-stock-got-mashed-on-monday"
+    "date": "2026-12-22",
+    "source": "Journal Arta",
+    "tag": "SK 海力士 🇰🇷",
+    "title": "🇰🇷 韓晶片出口三倍增，SK 海力士產能訂到 2029",
+    "summary": "12 月上旬韓國晶片出口成長逾三倍，SK 海力士 12/21 收 124.7 萬韓元、漲 1.8%，記憶體產能預訂已排至 2029 年。需求能見度延長，但 20 兆韓元庫藏股已完成，股價支撐轉弱。",
+    "url": "https://journalarta.com/en/2026/12/22/sk-hynix-rises-1-8-as-chip-exports-triple-and-memory-bookings-extend-to-2029/"
   }
 ]
