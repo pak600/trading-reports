@@ -1,50 +1,50 @@
 [
   {
-    "date": "2026-12-28",
-    "source": "Motley Fool",
+    "date": "2026-12-29",
+    "source": "AP",
     "tag": "總體 🏛️",
-    "title": "📉 美軍打擊古巴、晶片出口管制壓抑科技股，美股小跌",
-    "summary": "S&P 500 跌 0.16%、Nasdaq 跌 0.38%。Trump 表示不阻擋晶片出口管制法案，科技股承壓，公用事業最弱；10 年期殖利率 5.04%，高利率續壓 AI 與電力股估值。",
-    "url": "https://www.fool.com/coverage/stock-market-today/2026/12/28/stock-market-today-dec-28-stocks-slip-as-tensions-with-cuba-and-new-ai-chip-export-curbs-weigh-on-tech/"
+    "title": "📉 大型科技股再回落，美股收低、殖利率續升",
+    "summary": "S&P 500 跌 0.34% 至 7,393、Nasdaq 跌 0.61%，高估值科技股拖累最重；美債殖利率走高，10 年期約 5.06%，1 月再升息預期續壓 AI、電力股與長債。",
+    "url": "https://wtop.com/national/2026/12/how-major-us-stock-indexes-fared-tuesday-12-29-2026/"
   },
   {
-    "date": "2026-12-28",
-    "source": "Yahoo Finance",
-    "tag": "黃金 🥇",
-    "title": "🥇 金價跌 1.1% 至 3,607 美元，地緣事件未帶來避險買盤",
-    "summary": "美國打擊古巴後黃金不漲反跌，收約 3,607 美元，10 年期殖利率 5.04%、美元走強。2026 年恐為黃金 2013 年來最差一年，GLD 收 329 美元，距 52 週低點約 4.6%。",
-    "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-214251417.html"
+    "date": "2026-12-29",
+    "source": "Motley Fool",
+    "tag": "記憶體 MU 💾",
+    "title": "💾 記憶體報價增速放緩疑慮，美光重挫 4.5% 領跌晶片",
+    "summary": "美光跌 4.54% 至 712.35 美元，市場擔心記憶體漲價趨緩，拖累半導體；金價同日跌 1.38% 至 3,553.5 美元。HBM 族群含 SK 海力士情緒轉弱，但不等於 AI 需求反轉。",
+    "url": "https://www.fool.com/coverage/stock-market-today/2026/12/29/stock-market-today-dec-29-nasdaq-slides-as-micron-leads-tech-sell-off-and-treasury-yields-rise/"
   },
   {
     "date": "2026-12-27",
-    "source": "SK hynix",
-    "tag": "000660.KS 💾",
-    "title": "💾 SK 海力士宣布 HBM4E 開發完成並開始量產",
-    "summary": "SK 海力士率先量產以 32Gb DRAM 為基礎的 8 層 HBM4E，並擴大 8 層、12 層標準品供應，同時與主要客戶開發客製化 HBM。HBM 世代領先鞏固其 AI 記憶體地位，美光需追趕。",
-    "url": "https://news.skhynix.com/en/mass-production-hbm4e/"
+    "source": "StockAnalysis",
+    "tag": "半導體 🔌",
+    "title": "🔌 Trump 不簽署但放行，晶片出口管制法 1/1 生效",
+    "summary": "Trump 不簽署《2026 出口管制現代化法案》，但讓它 1 月 1 日自動生效：禁止 Blackwell 級晶片銷往中國、強化追蹤與罰則並擴大設備管制，壓抑輝達、設備商與台積電供應鏈情緒。",
+    "url": "https://stockanalysis.com/news/trump-lets-chip-export-bill-become-law/"
   },
   {
-    "date": "2026-12-26",
+    "date": "2026-12-27",
     "source": "FinanceFeeds",
-    "tag": "MU 💾",
-    "title": "💾 美光連跌四日至 760 美元，本週焦點轉向晶片法案簽署",
-    "summary": "美光財報後自 860 美元回落 11.6%，12/28 除息。分析師目標中位數約 1,175 美元，大摩、Barclays 維持買進；出口管制法案須在 1/1 前簽署，為本週關鍵事件。",
-    "url": "https://financefeeds.com/micron-mu-stock-760-saturday-week-ahead-four-day-slide-before-ex-dividend-bull-806-bear-748/"
+    "tag": "ANT 🤖",
+    "title": "🤖 Anthropic 12 月大漲近五成，市值逾 2 兆美元",
+    "summary": "ANT 12/24 收 157.05 美元創新高，12 月漲約 47.5%；納入 Nasdaq-100 前的指數買盤推升 12/18 單日 12.8%。後續看解禁賣壓與 2 月財報。",
+    "url": "https://financefeeds.com/anthropic-ant-stock-157-sunday-worth-more-than-meta-on-15-percent-of-sales-bull-165-bear-138/"
   },
   {
-    "date": "2026-12-24",
-    "source": "Stocktwits",
-    "tag": "TLT 🏦",
-    "title": "🏦 核心 PCE 升至 3.4%，10 年期守在 5% 上方",
-    "summary": "11 月核心 PCE 年增 3.4%、為 2023 年底以來最高，1 月升息預期約八成。10 年期 5.02%、30 年期 5.44%、美元指數 106.6，長天期公債 TLT 持續承壓。",
-    "url": "https://stocktwits.com/news-articles/markets/equity/the-weekly-bond-spread-sticky-inflation-keeps-treasuries-boxed-in-this-week-as-fed-rate-hike-bets-hold-firm/cNdN1JlRaJv"
+    "date": "2026-12-23",
+    "source": "Admiral Markets",
+    "tag": "TSLA 🚗",
+    "title": "🚗 特斯拉 Q4 交車預計 1/2 公布，共識約 47.7 萬輛",
+    "summary": "市場共識約 47.7 萬輛，六家券商預估 48.25 萬至 51 萬輛，紀錄為 49.7 萬輛。前瞻本益比約 180 倍，交車不如預期的下檔大於超標的上檔，是年初最大的二元事件。",
+    "url": "https://admiralmarkets.com/analytics/traders-blog/tesla-q4-2026-deliveries"
   },
   {
-    "date": "2026-12-24",
-    "source": "Kalkine",
-    "tag": "SPCX 🚀",
-    "title": "🚀 星艦第 16 次試飛回收助推器、部署 24 顆衛星",
-    "summary": "SpaceX 星艦第 16 次試飛完成助推器回收並釋放 24 顆 Starlink V3 衛星，SPCX 收 155.15 美元、市值約 2.1 兆美元。12/8 解禁後股價回升，量價同步走強。",
-    "url": "https://kalkine.com/news/technology/spacex-nasdaqspcx-stock-edges-up-as-starship-flight-16-catches-booster-and-deploys-24-starlink-v3-satellites"
+    "date": "2026-12-21",
+    "source": "Vistra IR",
+    "tag": "AI 電力 ⚡",
+    "title": "⚡ Vistra 完成收購 Cogentrix，擴大發電機組",
+    "summary": "Vistra 完成收購 Cogentrix Energy；先前與 Diamondback 合資的德州 AI 資料中心電力園區，已有 AI 實驗室簽第一期購電協議。高槓桿在 5% 殖利率下仍是風險。",
+    "url": "https://investor.vistracorp.com/news?keywords=2025&l=10"
   }
 ]
