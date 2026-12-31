@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AVGO vs NVDA｜2027 進場比較｜多 AI 辯論｜2026.12.31</title>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=IBM+Plex+Mono:wght@300;400;600&family=Noto+Sans+TC:wght@300;400;700&display=swap" rel="stylesheet">
+<style>
+  :root{--bg:#06080f;--surface:#0a0d18;--surface2:#0f1422;--border:#131b30;--border2:#1a2540;--gold:#c9a84c;--gold2:#e8c96a;--text:#a9b9d6;--text2:#5a7096;--white:#e8eef8;--red:#ef5350;--green:#66bb6a;--orange:#ffa726;--cyan:#00d4ff;--nv:#76b900;--av:#cc092f;}
+  *{margin:0;padding:0;box-sizing:border-box;}
+  body{background:var(--bg);color:var(--text);font-family:'Noto Sans TC',sans-serif;font-weight:300;line-height:1.75;font-size:15px;}
+  body::before{content:'';position:fixed;inset:0;background-image:linear-gradient(rgba(201,168,76,0.018) 1px,transparent 1px),linear-gradient(90deg,rgba(201,168,76,0.018) 1px,transparent 1px);background-size:32px 32px;pointer-events:none;z-index:0;}
+  .wrap{max-width:1080px;margin:0 auto;padding:0 22px 80px;position:relative;z-index:1;}
+  a{color:var(--gold2);}
+  .back{display:inline-block;margin-top:22px;font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:1px;color:var(--text2);text-decoration:none;}
+  .back:hover{color:var(--gold);}
+  header{padding:34px 0 30px;border-bottom:1px solid var(--border2);}
+  .eyebrow{font-family:'IBM Plex Mono',monospace;font-size:11px;font-weight:600;letter-spacing:3px;color:var(--gold);margin-bottom:14px;}
+  h1{font-family:'Bebas Neue',sans-serif;font-size:clamp(40px,12vw,104px);line-height:0.9;letter-spacing:3px;color:var(--white);}
+  h1 .av{color:var(--av);} h1 .nv{color:var(--nv);} h1 .vs{color:var(--text2);font-size:0.5em;vertical-align:middle;margin:0 10px;}
+  .q{margin-top:16px;font-size:clamp(17px,2.4vw,21px);color:var(--white);font-weight:400;}
+  .meta{margin-top:14px;font-family:'IBM Plex Mono',monospace;font-size:11px;color:var(--text2);letter-spacing:0.5px;}
+  .fix{margin:26px 0 0;background:rgba(255,167,38,0.06);border:1px solid rgba(255,167,38,0.25);border-left:4px solid var(--orange);padding:16px 20px;font-size:14px;}
+  .fix b{color:var(--orange);font-weight:700;}
+  .fix ul{margin:8px 0 0 18px;}
+  .verdict{margin:28px 0 10px;background:linear-gradient(135deg,rgba(201,168,76,0.08),rgba(201,168,76,0.02));border:1px solid rgba(201,168,76,0.3);border-left:5px solid var(--gold);padding:22px 26px;}
+  .verdict .lbl{font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:3px;color:var(--gold);margin-bottom:8px;}
+  .verdict .big{font-size:clamp(19px,2.8vw,25px);color:var(--white);font-weight:700;line-height:1.5;}
+  .verdict p{margin-top:10px;}
+  .sh{display:flex;align-items:center;gap:14px;margin:46px 0 18px;padding-bottom:10px;border-bottom:1px solid var(--border2);}
+  .sn{font-family:'IBM Plex Mono',monospace;font-size:10px;font-weight:600;color:var(--gold);letter-spacing:2px;}
+  .st{font-family:'Bebas Neue',sans-serif;font-size:28px;color:var(--white);letter-spacing:2px;}
+  .st small{font-family:'Noto Sans TC',sans-serif;font-size:15px;color:var(--text);letter-spacing:0;margin-left:8px;font-weight:400;}
+  .seats{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px;}
+  .seat{background:var(--surface);border:1px solid var(--border2);padding:18px;}
+  .seat .nm{font-family:'IBM Plex Mono',monospace;font-size:11px;font-weight:600;letter-spacing:1.5px;color:var(--white);}
+  .seat .md{font-family:'IBM Plex Mono',monospace;font-size:9.5px;color:var(--text2);margin-bottom:12px;}
+  .pill{display:inline-block;font-family:'IBM Plex Mono',monospace;font-size:11px;font-weight:600;letter-spacing:1.5px;padding:3px 10px;margin-bottom:10px;}
+  .p-nv{background:rgba(118,185,0,0.1);color:var(--nv);border:1px solid rgba(118,185,0,0.35);}
+  .p-av{background:rgba(204,9,47,0.1);color:#ff5c7a;border:1px solid rgba(204,9,47,0.4);}
+  .p-mix{background:rgba(255,167,38,0.08);color:var(--orange);border:1px solid rgba(255,167,38,0.3);}
+  .seat .conf{font-family:'Bebas Neue',sans-serif;font-size:40px;line-height:1;color:var(--white);}
+  .seat .conf span{font-size:15px;color:var(--text2);margin-left:4px;font-family:'IBM Plex Mono',monospace;}
+  .seat .why{font-size:13px;margin-top:8px;}
+  .seat .path{font-family:'IBM Plex Mono',monospace;font-size:10px;color:var(--text2);margin-top:10px;border-top:1px solid var(--border);padding-top:8px;}
+  table{width:100%;border-collapse:collapse;font-size:13.5px;background:var(--surface);border:1px solid var(--border2);}
+  th,td{padding:9px 12px;border-bottom:1px solid var(--border);text-align:left;vertical-align:top;}
+  th{font-family:'IBM Plex Mono',monospace;font-size:10.5px;font-weight:600;letter-spacing:1px;color:var(--gold);background:var(--surface2);}
+  td.n{font-family:'IBM Plex Mono',monospace;white-space:nowrap;}
+  .up{color:var(--green);} .dn{color:var(--red);}
+  .tw{overflow-x:auto;}
+  .note{font-size:12.5px;color:var(--text2);margin-top:8px;}
+  .two{display:grid;grid-template-columns:1fr 1fr;gap:12px;}
+  @media(max-width:760px){.two{grid-template-columns:1fr;}}
+  .box{background:var(--surface);border:1px solid var(--border2);padding:18px 20px;}
+  .box h3{font-size:15px;color:var(--white);font-weight:700;margin-bottom:8px;}
+  .box ol,.box ul{margin-left:18px;font-size:14px;}
+  .box li{margin-bottom:6px;}
+  .box li b{color:var(--white);font-weight:700;}
+  .bar{display:flex;align-items:center;gap:10px;margin:6px 0;font-family:'IBM Plex Mono',monospace;font-size:11.5px;}
+  .bar .k{width:92px;color:var(--text);}
+  .bar .t{flex:1;height:14px;background:var(--surface2);position:relative;}
+  .bar .f{height:100%;}
+  .bar .v{width:62px;text-align:right;color:var(--white);}
+  .f-nv{background:linear-gradient(90deg,rgba(118,185,0,0.5),var(--nv));}
+  .f-av{background:linear-gradient(90deg,rgba(204,9,47,0.5),#ff5c7a);}
+  .tl{border-left:2px solid var(--border2);margin-left:6px;padding-left:20px;}
+  .tl .ev{position:relative;margin-bottom:16px;}
+  .tl .ev::before{content:'';position:absolute;left:-27px;top:7px;width:12px;height:12px;background:var(--bg);border:2px solid var(--gold);border-radius:50%;}
+  .tl .d{font-family:'IBM Plex Mono',monospace;font-size:11px;color:var(--gold);letter-spacing:1px;}
+  .tl .e{color:var(--white);font-weight:400;}
+  .tl .s{font-size:13px;}
+  .ok{color:var(--green);font-weight:600;} .bad{color:var(--red);font-weight:600;} .warn{color:var(--orange);font-weight:600;}
+  .disc{margin-top:46px;padding:16px 20px;border:1px solid var(--border2);font-size:12.5px;color:var(--text2);}
+  .src{font-size:12.5px;margin-left:18px;}
+  .src li{margin-bottom:4px;word-break:break-all;}
+  footer{margin-top:30px;font-family:'IBM Plex Mono',monospace;font-size:10.5px;color:var(--text2);text-align:center;}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <a class="back" href="index.html">← 回到 TRADING REPORTS</a>
+
+  <header>
+    <div class="eyebrow">MULTI-AI DEBATE · 5 SEATS · 3 ROUNDS</div>
+    <h1><span class="av">AVGO</span><span class="vs">VS</span><span class="nv">NVDA</span></h1>
+    <div class="q">「銀行都建議買 AVGO，但 NVDA 估值更低，是不是更有獲利空間？」以 2027 年來看。</div>
+    <div class="meta">2026-12-31 ｜ 資料截至 2026-12-30 收盤 ｜ NVDA $136.67 ・ AVGO $393.69 ｜ 一般分析，非投資建議</div>
+  </header>
+
+  <div class="fix">
+    <b>更正公告</b>：本題第一、二輪用的資料有錯，已在第三輪更正後重新判斷。
+    <ul>
+      <li>黃仁勳 11/11 辭職、<b>11/23 已由董事會一致決議復職</b>（SEC 8-K）。「CEO 真空」的前提不存在。</li>
+      <li>AVGO「EPS 30 天 26 次下修、13 次上修」是 <b>10/27 的舊統計</b>，不是年底數字。</li>
+      <li>TradingAgents 的 NVDA「賣出」報告，現金流那段數字<b>和 10-Q 對不上</b>（見第 05 節）。</li>
+    </ul>
+  </div>
+
+  <div class="verdict">
+    <div class="lbl">一句話結論</div>
+    <div class="big">說法在「期望報酬」上成立，在「確定性」上不成立。</div>
+    <p>算了情境機率的三席，都得出 NVDA 的加權期望報酬約是 AVGO 的兩倍（約 +24% 到 +30%，對 AVGO 約 +12%）；Manus 用分析師目標價算，也是 NVDA 空間較大（約 70% 對 27%）。但 NVDA 有約四分之一機率跌兩到三成，AVGO 最壞約跌兩成。銀行偏好 AVGO，排的是「風險調整後」的順序，不是「漲最多」。</p>
+    <p>最後五席分成兩派：<b style="color:var(--nv)">NVDA 2 席</b>（末將、nemotron）、<b style="color:#ff5c7a">AVGO 2 席</b>（particle、Manus，都是風險調整後），TradingAgents 短線偏 AVGO。分歧不在期望值，而在<b style="color:var(--white)">能不能承受 NVDA 的事件風險</b>。</p>
+  </div>
+
+  <div class="sh"><span class="sn">01</span><span class="st">SEATS<small>各席最終立場</small></span></div>
+  <div class="seats">
+    <div class="seat">
+      <div class="nm">末將 · CLAUDE</div><div class="md">主持與整合</div>
+      <div class="pill p-nv">偏 NVDA</div>
+      <div class="conf">57<span>%</span></div>
+      <div class="why">2027 年 NVDA 跑贏 AVGO 的機率。加權報酬 NVDA 約 +26.5%、AVGO 約 +12.7%。最脆弱的假設是 NVDA 樂觀情境的機率。</div>
+      <div class="path">R1 沒有明顯優勢 → R2 同左 → R3 偏 NVDA</div>
+    </div>
+    <div class="seat">
+      <div class="nm">NEMOTRON</div><div class="md">nvidia/nemotron-3-ultra · 免費</div>
+      <div class="pill p-nv">偏 NVDA</div>
+      <div class="conf">60<span>%</span></div>
+      <div class="why">收回「CEO 真空」和「AVGO 預估下修」兩個論點後改立場。加權報酬 NVDA 約 +23.6%、AVGO 約 +12.1%，但承認尾部風險較重。</div>
+      <div class="path">R1 AVGO 75% → R2 AVGO 70% → R3 <b style="color:var(--nv)">NVDA 60%</b></div>
+    </div>
+    <div class="seat">
+      <div class="nm">PARTICLE</div><div class="md">particle-ai/particle-1 · 免費</div>
+      <div class="pill p-av">略偏 AVGO</div>
+      <div class="conf">58<span>%</span></div>
+      <div class="why">自己算出 NVDA 加權約 +29.7%、AVGO 約 +11.9%，仍選 AVGO：調查和內控缺失「難以定時」。2 月財報指引守住、調查以罰款結案，就轉偏 NVDA。</div>
+      <div class="path">R1 AVGO 55% → R2 AVGO 55% → R3 AVGO 58%</div>
+    </div>
+    <div class="seat">
+      <div class="nm">MANUS</div><div class="md">主帳戶 · 有上網查證</div>
+      <div class="pill p-av">略偏 AVGO</div>
+      <div class="conf">62<span>%</span></div>
+      <div class="why">風險調整後偏 AVGO；若能承受治理與政策風險、且相信獲利預估，NVDA 的估值與上行更吸引人。抓出多項資料錯誤。</div>
+      <div class="path">只參加第三輪（查證＋獨立分析）</div>
+    </div>
+    <div class="seat">
+      <div class="nm">TRADINGAGENTS</div><div class="md">多代理人框架 · 免費模型</div>
+      <div class="pill p-mix">AVGO 加碼 ／ NVDA 賣出</div>
+      <div class="conf" style="font-size:26px;line-height:1.2">$495 ／ $119</div>
+      <div class="why">AVGO 6–12 個月目標，建議等 $360–375 分批；NVDA 3–6 個月目標。<span class="warn">NVDA 基本面理由多與 10-Q 不符，AVGO 財報落後一季。</span></div>
+      <div class="path">AVGO 12/31 重跑 · NVDA 用 12/31 輪替報告</div>
+    </div>
+  </div>
+
+  <div class="sh"><span class="sn">02</span><span class="st">NUMBERS<small>關鍵數字對照</small></span></div>
+  <div class="tw"><table>
+    <tr><th></th><th>NVDA</th><th>AVGO</th></tr>
+    <tr><td>股價（12/30 收盤）</td><td class="n">$136.67（今年 <span class="dn">−26.7%</span>）</td><td class="n">$393.69（一個月 <span class="up">+21.4%</span>）</td></tr>
+    <tr><td>預估本益比</td><td class="n">約 8.2 倍（FY2028 EPS $16.62）</td><td class="n">約 20 倍（未來一年）</td></tr>
+    <tr><td>EPS 預估方向</td><td><span class="up">上修</span>：90 天前 $15.68 → $16.62；一個月 41 次上修、3–4 次下修；最低預估 $12.27</td><td>12 月財報後最新修正次數<b>查不到</b>；券商下調的是目標價</td></tr>
+    <tr><td>平均目標價</td><td class="n">$231（11 月 $328）</td><td class="n">隱含約 +27%</td></tr>
+    <tr><td>最近一季</td><td>營收 $1,158 億（年增 103%）、淨利 $653 億</td><td>營收 $354 億（年增 97%）、AI $223 億（年增 245%）</td></tr>
+    <tr><td>下一季指引</td><td>$1,300 億 ±3%，不含中國；毛利率 71–72%</td><td>$387 億，其中 AI $260 億；非 GAAP 毛利率 73% → 71%</td></tr>
+    <tr><td>主要事件風險</td><td>董事會獨立調查、內控重大缺失、出口管制、國會證詞、擔保 $1,180 億</td><td>客戶集中、毛利率下滑、剛漲一波較擁擠</td></tr>
+  </table></div>
+  <div class="note">注意：拿 AVGO 管理層 FY2028 EPS 目標 $30 算出的 13 倍，和 NVDA 的 8 倍期間不同，不能直接比。NVDA 的折價幾乎全在本益比：獲利預估往上，目標價往下。</div>
+
+  <div class="sh"><span class="sn">03</span><span class="st">SCENARIOS<small>情境推演（主觀機率，思考工具）</small></span></div>
+  <div class="two">
+    <div class="box">
+      <h3 style="color:var(--nv)">NVDA（末將版本）</h3>
+      <table>
+        <tr><th>情境</th><th>機率</th><th>一年後</th><th>報酬</th></tr>
+        <tr><td>樂觀：財報守住、調查小額罰款、本益比回 13–15 倍</td><td class="n">35%</td><td class="n">$215–250</td><td class="n up">+57%～+82%</td></tr>
+        <tr><td>中性：EPS 約 $16、陰影還在、10–11 倍</td><td class="n">40%</td><td class="n">$160–176</td><td class="n up">+17%～+28%</td></tr>
+        <tr><td>悲觀：砍單或法律升級、EPS $12–13、8 倍</td><td class="n">25%</td><td class="n">約 $100</td><td class="n dn">約 −27%</td></tr>
+      </table>
+    </div>
+    <div class="box">
+      <h3 style="color:#ff5c7a">AVGO（末將版本）</h3>
+      <table>
+        <tr><th>情境</th><th>機率</th><th>一年後</th><th>報酬</th></tr>
+        <tr><td>樂觀：$1,250 億 AI 指引達成、FY2028 EPS 往 $30 走</td><td class="n">35%</td><td class="n">約 $540</td><td class="n up">約 +36%</td></tr>
+        <tr><td>中性：達成但毛利率續降、17–18 倍</td><td class="n">45%</td><td class="n">約 $435</td><td class="n up">約 +9%</td></tr>
+        <tr><td>悲觀：大客戶流失或 OpenAI 出事、15 倍</td><td class="n">20%</td><td class="n">約 $315</td><td class="n dn">約 −21%</td></tr>
+      </table>
+    </div>
+  </div>
+  <div class="box" style="margin-top:12px">
+    <h3>三席各自的機率算出的加權報酬</h3>
+    <div class="bar"><span class="k">末將 NVDA</span><span class="t"><span class="f f-nv" style="width:89%;display:block"></span></span><span class="v">+26.5%</span></div>
+    <div class="bar"><span class="k">末將 AVGO</span><span class="t"><span class="f f-av" style="width:43%;display:block"></span></span><span class="v">+12.7%</span></div>
+    <div class="bar"><span class="k">nemotron NVDA</span><span class="t"><span class="f f-nv" style="width:79%;display:block"></span></span><span class="v">+23.6%</span></div>
+    <div class="bar"><span class="k">nemotron AVGO</span><span class="t"><span class="f f-av" style="width:41%;display:block"></span></span><span class="v">+12.1%</span></div>
+    <div class="bar"><span class="k">particle NVDA</span><span class="t"><span class="f f-nv" style="width:100%;display:block"></span></span><span class="v">+29.7%</span></div>
+    <div class="bar"><span class="k">particle AVGO</span><span class="t"><span class="f f-av" style="width:40%;display:block"></span></span><span class="v">+11.9%</span></div>
+    <p class="note">NVDA 樂觀情境機率：末將 35%、nemotron 30%、particle 38%。敏感度：把 NVDA 樂觀機率挪約 15 個百分點到悲觀（降到約 20%），兩支的加權報酬就打平。三席都在這條線之上，所以分歧不在期望值，在風險承受度。</p>
+  </div>
+
+  <div class="sh"><span class="sn">04</span><span class="st">CONSENSUS<small>共識與分歧</small></span></div>
+  <div class="two">
+    <div class="box">
+      <h3>共識</h3>
+      <ol>
+        <li><b>NVDA 期望報酬較高</b>，但確定性較低。</li>
+        <li><b>NVDA 的折價是本益比，不是獲利。</b>市場在替調查、內控缺失、出口管制、擔保打折。</li>
+        <li><b>OpenAI 是兩支的共同風險。</b>AVGO 預期它在 FY2028 成為第二大 XPU 客戶；NVDA 的 SB Energy 擔保在 OpenAI 關係企業違約時才觸發。換股避險的效果比表面上小。</li>
+        <li><b>「銀行都推 AVGO」是風險調整後的排序</b>，摩根士丹利、美銀列它為半導體首選；Jefferies 是跨產業名單。</li>
+        <li><b>2 月底 NVDA 財報是最關鍵的驗證點。</b></li>
+      </ol>
+    </div>
+    <div class="box">
+      <h3>分歧</h3>
+      <ul>
+        <li><b>NVDA 的事件風險多久會解除？</b>末將、nemotron：2 月財報守住、調查小額罰款收場的機率夠高。particle、Manus：調查沒有完成日，隨時可能跳空。</li>
+        <li><b>AVGO 是否太擁擠？</b>一個月漲 21.4%、多家銀行同列首選。末將、nemotron 認為壓縮了空間；particle 只小幅下調，仍偏 AVGO。</li>
+        <li><b>短線技術面要不要看？</b>NVDA 低於 200 日均線約 29%、死亡交叉；TradingAgents 據此看空 3–6 個月。其他席位看的是一整年。</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="sh"><span class="sn">05</span><span class="st">FACT CHECK<small>TradingAgents 數據查核</small></span></div>
+  <div class="tw"><table>
+    <tr><th>TradingAgents 的 NVDA 報告說</th><th>10-Q（FY2027 Q3，到 2026-10-25）</th><th>判定</th></tr>
+    <tr><td>營運現金流 $241 億、淨利 $597 億，轉換率 40%</td><td>$597 億是 Q2 淨利；Q3 淨利 $653 億、營運現金流推算約 $483 億，轉換率約 74%</td><td class="bad">錯</td></tr>
+    <tr><td>應收帳款季增 55%</td><td>$631 億 → $810 億，約 +28%</td><td class="bad">錯</td></tr>
+    <tr><td>DSO 從 45 天升到 60 天</td><td>Q2 約 60 天、Q3 約 64 天（第三方算法）</td><td class="warn">起點錯</td></tr>
+    <tr><td>總債務季增 210%</td><td>$250 億公司債是 6 月（Q2）發的；Q3 沒有新發債</td><td class="bad">錯</td></tr>
+    <tr><td>淨現金變成淨負債 $109 億</td><td>現金加有價證券 $977 億，債務 $324 億</td><td class="bad">錯</td></tr>
+    <tr><td>多出 $369 億限制性現金</td><td>資產負債表沒有這一項</td><td class="bad">錯</td></tr>
+    <tr><td>技術面：低於 200 日均線約 29%、死亡交叉、量縮</td><td>—</td><td class="ok">成立（3–6 個月視野）</td></tr>
+  </table></div>
+  <div class="note">真正值得注意的是：應收帳款大增，因為對部分投資等級大客戶給了 90 天到一年的付款期，兩家客戶各佔 18% 和 17%；擔保總額 $1,180 億（SB Energy $1,050 億），第一期最早 FY2029 生效，目前沒有付過錢。AVGO 那份報告的財報資料只到 2026-07-31，落後一季。季度營運現金流是第三方推算。</div>
+
+  <div class="sh"><span class="sn">06</span><span class="st">WATCHLIST<small>2027 上半年要盯的訊號</small></span></div>
+  <div class="tl">
+    <div class="ev"><div class="d">2027 年 1 月初</div><div class="e">CES 黃仁勳主題演講；出口管制法是否生效</div><div class="s">法案已過兩院，但「1/1 生效」和「全面禁 Blackwell」都還不確定；看 BIS 怎麼分類。</div></div>
+    <div class="ev"><div class="d">2 月底</div><div class="e">NVDA FY2027 Q4 財報與 FY2028 指引</div><div class="s">最關鍵的一次。指引守住或上修：particle 說會轉偏 NVDA。指引低於共識：nemotron 說會轉回 AVGO 或觀望。也看應收帳款的付款期有沒有繼續拉長。</div></div>
+    <div class="ev"><div class="d">3 月</div><div class="e">AVGO FY2027 Q1 財報</div><div class="s">AI 營收能不能達到 $260 億指引；毛利率能不能停在 71% 附近；EPS 預估修正方向。</div></div>
+    <div class="ev"><div class="d">隨時</div><div class="e">NVDA 董事會調查結論、罰款、SEC 8-K；OpenAI 融資</div><div class="s">調查沒有公布完成時間；紐約州檢察長也在調查。SB Energy 擔保有沒有提前生效。</div></div>
+  </div>
+
+  <div class="sh"><span class="sn">07</span><span class="st">FRAMEWORK<small>判斷框架（不是買賣建議）</small></span></div>
+  <div class="two">
+    <div class="box">
+      <h3 style="color:#ff5c7a">重視確定性 → AVGO 的故事比較完整</h3>
+      <ul>
+        <li>要接受約 20 倍的本益比，以及剛漲完一波的位置。</li>
+        <li>TradingAgents 建議等回到 $360–375（200 日均線附近）再分批，可以當參考。</li>
+      </ul>
+    </div>
+    <div class="box">
+      <h3 style="color:var(--nv)">願意承擔事件風險 → NVDA 賠率較高</h3>
+      <ul>
+        <li>要能忍受調查、罰款、國會、出口管制消息造成的跳空。</li>
+        <li>技術面還在下跌趨勢，等 2 月財報驗證再動，是比較保守的做法。</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="disc">
+    <b>免責聲明</b>：本頁是多個 AI 模型的辯論整理，屬一般資訊，不是個人化的投資建議，也不構成買賣邀約。末將（Claude）與各模型都不是持牌投資顧問。情境機率是主觀估計。免費模型不能上網，只依整理好的資料推論；Manus 有上網查證。資料可能有誤，請以公司公告和 SEC 文件為準。退出的席位：glm、gemma、intellect（上游伺服器太擠）、flint（逾時）。
+  </div>
+
+  <div class="sh"><span class="sn">08</span><span class="st">SOURCES<small>來源</small></span></div>
+  <ul class="src">
+    <li>NVIDIA 8-K 黃仁勳復職：<a href="https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000090/nov23pressrelease.htm">sec.gov</a></li>
+    <li>NVIDIA NT 10-Q：<a href="https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000095/q3fy27nt10-q.htm">sec.gov</a></li>
+    <li>NVIDIA FY2027 Q3 10-Q：<a href="https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000101/nvda-20261025.htm">sec.gov</a></li>
+    <li>NVDA 現金流量表（第三方推算）：<a href="https://plicit.ai/financials/nvda/fy2027-q3-cash-flow">plicit.ai</a>；10-Q 解讀：<a href="https://ikmholdings.com/articles/nvidia-q3-fiscal-2027-10q-deep-dive/">ikmholdings.com</a></li>
+    <li>NVDA FY2028 EPS 共識：<a href="https://www.nasdaq.com/articles/nvidia-stock-down-2026-it-buy-heading-2027">nasdaq.com</a>；修正次數：<a href="https://247wallst.com/investing/2026/12/28/nvidia-fell-nearly-24-in-2026-while-its-revenue-nearly-doubled-is-it-the-bargain-of-2027/">247wallst.com</a></li>
+    <li>Broadcom Q4 財報：<a href="https://www.cnbc.com/2026/12/09/broadcom-avgo-q4-2026-earnings-report.html">cnbc.com</a>；Bernstein 下調目標價：<a href="https://www.techflowpost.com/en-US/article/36123/bernstein-broadcom-q4-ai-revenue-guidance-up-to-125b-target-down-to-475">techflowpost.com</a></li>
+    <li>黃仁勳國會作證：<a href="https://fortune.com/2026/12/02/government-warn-nvidia-jensen-huang-hearings-testimony-congress/">fortune.com</a></li>
+    <li>出口管制法：<a href="https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html">cnbc.com</a>、<a href="https://www.nbcnews.com/politics/white-house/trump-wont-sign-ai-chip-export-bill-unanimously-passed-cong-rcna616142">nbcnews.com</a>、<a href="https://www.aljazeera.com/news/2026/12/25/trump-set-to-sign-bill-seeking-ai-chip-curbs-on-china-what-we-know">aljazeera.com</a></li>
+    <li>Megaspeed 相關調查：<a href="https://qz.com/the-investigations-and-fallout-around-jensen-huangs-foreign-affairs">qz.com</a></li>
+  </ul>
+
+  <footer>PAK600 TRADING REPORTS · MULTI-AI DEBATE · 2026-12-31</footer>
+</div>
+<script data-goatcounter="https://pak600.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>
