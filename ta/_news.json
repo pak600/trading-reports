@@ -1,50 +1,42 @@
 [
   {
-    "date": "2026-12-29",
-    "source": "AP",
+    "date": "2026-12-30",
+    "source": "investingLive",
     "tag": "總體 🏛️",
-    "title": "📉 大型科技股再回落，美股收低、殖利率續升",
-    "summary": "S&P 500 跌 0.34% 至 7,393、Nasdaq 跌 0.61%，高估值科技股拖累最重；美債殖利率走高，10 年期約 5.06%，1 月再升息預期續壓 AI、電力股與長債。",
-    "url": "https://wtop.com/national/2026/12/how-major-us-stock-indexes-fared-tuesday-12-29-2026/"
+    "title": "🦅 Fed 紀要偏鷹：幾乎全員認為需再升息",
+    "summary": "12/8–9 會議紀要顯示幾乎所有官員認為進一步升息恰當，少數人曾考慮一次升 2 碼；1 月升息機率仍約 85%，10 年期殖利率守在 5% 以上，長債、AI 與電力基建等利率敏感部位持續承壓。",
+    "url": "https://investinglive.com/central-banks/fed-minutes-almost-all-participants-see-further-rate-hikes-as-appropriate/"
   },
   {
-    "date": "2026-12-29",
-    "source": "Motley Fool",
-    "tag": "記憶體 MU 💾",
-    "title": "💾 記憶體報價增速放緩疑慮，美光重挫 4.5% 領跌晶片",
-    "summary": "美光跌 4.54% 至 712.35 美元，市場擔心記憶體漲價趨緩，拖累半導體；金價同日跌 1.38% 至 3,553.5 美元。HBM 族群含 SK 海力士情緒轉弱，但不等於 AI 需求反轉。",
-    "url": "https://www.fool.com/coverage/stock-market-today/2026/12/29/stock-market-today-dec-29-nasdaq-slides-as-micron-leads-tech-sell-off-and-treasury-yields-rise/"
-  },
-  {
-    "date": "2026-12-27",
-    "source": "StockAnalysis",
-    "tag": "半導體 🔌",
-    "title": "🔌 Trump 不簽署但放行，晶片出口管制法 1/1 生效",
-    "summary": "Trump 不簽署《2026 出口管制現代化法案》，但讓它 1 月 1 日自動生效：禁止 Blackwell 級晶片銷往中國、強化追蹤與罰則並擴大設備管制，壓抑輝達、設備商與台積電供應鏈情緒。",
-    "url": "https://stockanalysis.com/news/trump-lets-chip-export-bill-become-law/"
+    "date": "2026-12-28",
+    "source": "Reuters（Business Today 轉載）",
+    "tag": "黃金 GLD 🥇",
+    "title": "🥇 金價再跌約 1%，全年將寫 2013 年來最差表現",
+    "summary": "在 Fed 升息循環、10 年期殖利率逾 5% 與美元走強壓制下，金價年初以來跌約 16%，較 1 月高點回落逾三成；實質利率與美元何時見頂，是黃金與 GLD 能否止跌的關鍵。",
+    "url": "https://www.businesstoday.com.my/2026/12/28/gold-heads-for-worst-annual-performance-since-2013-prices-slide-1/"
   },
   {
     "date": "2026-12-27",
-    "source": "FinanceFeeds",
-    "tag": "ANT 🤖",
-    "title": "🤖 Anthropic 12 月大漲近五成，市值逾 2 兆美元",
-    "summary": "ANT 12/24 收 157.05 美元創新高，12 月漲約 47.5%；納入 Nasdaq-100 前的指數買盤推升 12/18 單日 12.8%。後續看解禁賣壓與 2 月財報。",
-    "url": "https://financefeeds.com/anthropic-ant-stock-157-sunday-worth-more-than-meta-on-15-percent-of-sales-bull-165-bear-138/"
+    "source": "Korea Times",
+    "tag": "記憶體 000660.KS 💾",
+    "title": "💾 SK 海力士提前量產 HBM4E，搶先卡位",
+    "summary": "SK 海力士宣布提前量產 8 層 32GB HBM4E，能效較 HBM4 提升約 20%；市調預估三星 2027 年 HBM 出貨可能反超，HBM 龍頭之爭升溫，也牽動美光等同業評價。",
+    "url": "https://www.koreatimes.co.kr/business/companies/20261227/sk-hynix-begins-mass-production-of-hbm4e"
   },
   {
-    "date": "2026-12-23",
-    "source": "Admiral Markets",
-    "tag": "TSLA 🚗",
-    "title": "🚗 特斯拉 Q4 交車預計 1/2 公布，共識約 47.7 萬輛",
-    "summary": "市場共識約 47.7 萬輛，六家券商預估 48.25 萬至 51 萬輛，紀錄為 49.7 萬輛。前瞻本益比約 180 倍，交車不如預期的下檔大於超標的上檔，是年初最大的二元事件。",
-    "url": "https://admiralmarkets.com/analytics/traders-blog/tesla-q4-2026-deliveries"
+    "date": "2026-12-27",
+    "source": "TIKR",
+    "tag": "BRK-B 🏦",
+    "title": "🏦 Abel 約 $500 回購 140 億，現價已高於回購區",
+    "summary": "Abel 上任首年 Berkshire 回購約 140 億美元、價位集中在每股約 $500，B 股 12/24 收 $587.84、接近 52 週高點；2 月財報與首封股東信將揭露高價位是否續買。",
+    "url": "https://www.tikr.com/blog/greg-abel-bought-about-14-billion-of-berkshire-near-500-a-share-under-500-is-a-completely-different-conversation"
   },
   {
-    "date": "2026-12-21",
-    "source": "Vistra IR",
-    "tag": "AI 電力 ⚡",
-    "title": "⚡ Vistra 完成收購 Cogentrix，擴大發電機組",
-    "summary": "Vistra 完成收購 Cogentrix Energy；先前與 Diamondback 合資的德州 AI 資料中心電力園區，已有 AI 實驗室簽第一期購電協議。高槓桿在 5% 殖利率下仍是風險。",
-    "url": "https://investor.vistracorp.com/news?keywords=2025&l=10"
+    "date": "2026-12-22",
+    "source": "OPB／NPR",
+    "tag": "半導體 NVDA 🇺🇸",
+    "title": "🇺🇸 國會通過出口管制法案，輝達對中銷售再受限",
+    "summary": "參眾兩院通過《出口管制現代化法案》，Blackwell 等級晶片對中禁售至少 18 個月，H200 等級需許可並提前通知國會，並要求追蹤晶片防走私；輝達與記憶體股的中國業務能見度下降。",
+    "url": "https://www.opb.org/article/2026/12/22/heres-whats-in-the-new-bill-limiting-nvidia-chip-sales-to-china/"
   }
 ]
