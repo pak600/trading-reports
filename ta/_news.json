@@ -1,42 +1,50 @@
 [
   {
-    "date": "2026-12-30",
-    "source": "investingLive",
-    "tag": "總體 🏛️",
-    "title": "🦅 Fed 紀要偏鷹：幾乎全員認為需再升息",
-    "summary": "12/8–9 會議紀要顯示幾乎所有官員認為進一步升息恰當，少數人曾考慮一次升 2 碼；1 月升息機率仍約 85%，10 年期殖利率守在 5% 以上，長債、AI 與電力基建等利率敏感部位持續承壓。",
-    "url": "https://investinglive.com/central-banks/fed-minutes-almost-all-participants-see-further-rate-hikes-as-appropriate/"
+    "date": "2026-12-31",
+    "source": "Yahoo Finance",
+    "tag": "美債殖利率 📈",
+    "title": "📈 10 年期美債收在 5% 之上，Fed 紀要預告再升息",
+    "summary": "12/31 美債殖利率跳升，10 年期站上 5.2%、30 年期約 5.58%，為 2001 年以來最高年終水準；Fed 紀要顯示多數官員認為 2027 年需再升息，長債與高估值成長股承壓。",
+    "url": "https://finance.yahoo.com/markets/currencies/articles/u-10-yield-heads-1st-143707282.html"
+  },
+  {
+    "date": "2026-12-31",
+    "source": "Motley Fool",
+    "tag": "美股收官 📉",
+    "title": "📉 美股年終最後一日下跌，油價因伊朗風險飆漲",
+    "summary": "S&P 500 最後交易日跌 0.87% 至 7,267、那斯達克跌 0.96%；攻擊伊朗的報導推升油價約 6%，加上銅關稅與殖利率上升，S&P 500 全年僅漲約 6%，為 2022 年以來最弱。",
+    "url": "https://www.fool.com/coverage/stock-market-today/2026/12/31/stock-market-today-dec-31-dow-s-and-p-500-and-nasdaq-tumble-as-oil-surges-and-copper-tariffs-shake-wall-street-on-2026-s-final-trading-day/"
+  },
+  {
+    "date": "2026-12-29",
+    "source": "Kitco",
+    "tag": "黃金 GLD 🥇",
+    "title": "🥇 金價跌至五週低點，全年恐創 2013 年來最差",
+    "summary": "現貨金 12/29 收約 3,564 美元、創五週低點；美元走強、Fed 12/9 升息至 4.00–4.25% 並暗示再升，實質殖利率居高不下，黃金全年跌約 17%，持有機會成本持續上升。",
+    "url": "https://www.kitco.com/opinion/2026-12-29/gold-price-falls-five-week-low-ahead-fed-minutes"
   },
   {
     "date": "2026-12-28",
-    "source": "Reuters（Business Today 轉載）",
-    "tag": "黃金 GLD 🥇",
-    "title": "🥇 金價再跌約 1%，全年將寫 2013 年來最差表現",
-    "summary": "在 Fed 升息循環、10 年期殖利率逾 5% 與美元走強壓制下，金價年初以來跌約 16%，較 1 月高點回落逾三成；實質利率與美元何時見頂，是黃金與 GLD 能否止跌的關鍵。",
-    "url": "https://www.businesstoday.com.my/2026/12/28/gold-heads-for-worst-annual-performance-since-2013-prices-slide-1/"
+    "source": "Fortune",
+    "tag": "半導體出口管制 🔒",
+    "title": "🔒 晶片出口管制法 1/1 生效，亞洲晶片股走跌",
+    "summary": "Trump 不簽署也不否決《2026 出口管制現代化法案》，法案 2027-01-01 自動生效，收緊先進 AI 晶片與設備出口中國；中芯、SK 海力士、三星下跌，美光、輝達等美股晶片同步承壓。",
+    "url": "https://fortune.com/2026/12/28/asian-chip-stocks-slide-trump-export-control-bill/"
   },
   {
-    "date": "2026-12-27",
-    "source": "Korea Times",
-    "tag": "記憶體 000660.KS 💾",
-    "title": "💾 SK 海力士提前量產 HBM4E，搶先卡位",
-    "summary": "SK 海力士宣布提前量產 8 層 32GB HBM4E，能效較 HBM4 提升約 20%；市調預估三星 2027 年 HBM 出貨可能反超，HBM 龍頭之爭升溫，也牽動美光等同業評價。",
-    "url": "https://www.koreatimes.co.kr/business/companies/20261227/sk-hynix-begins-mass-production-of-hbm4e"
+    "date": "2026-12-28",
+    "source": "24/7 Wall St.",
+    "tag": "SK 海力士 000660.KS 💾",
+    "title": "💾 SK 海力士中國廠設備許可 12/31 到期",
+    "summary": "出口管制法生效在即，SK 海力士無錫、大連廠與三星西安廠引進美國設備的一年期許可 12/31 到期，韓國記憶體股走低；HBM 需求仍強，但中國產能升級受限成 2027 年變數，可與美光對照。",
+    "url": "https://247wallst.com/investing/2026/12/28/sk-hynix-and-samsung-stocks-slide-in-asias-first-trade-on-trumps-chip-bill-flip/"
   },
   {
-    "date": "2026-12-27",
-    "source": "TIKR",
-    "tag": "BRK-B 🏦",
-    "title": "🏦 Abel 約 $500 回購 140 億，現價已高於回購區",
-    "summary": "Abel 上任首年 Berkshire 回購約 140 億美元、價位集中在每股約 $500，B 股 12/24 收 $587.84、接近 52 週高點；2 月財報與首封股東信將揭露高價位是否續買。",
-    "url": "https://www.tikr.com/blog/greg-abel-bought-about-14-billion-of-berkshire-near-500-a-share-under-500-is-a-completely-different-conversation"
-  },
-  {
-    "date": "2026-12-22",
-    "source": "OPB／NPR",
-    "tag": "半導體 NVDA 🇺🇸",
-    "title": "🇺🇸 國會通過出口管制法案，輝達對中銷售再受限",
-    "summary": "參眾兩院通過《出口管制現代化法案》，Blackwell 等級晶片對中禁售至少 18 個月，H200 等級需許可並提前通知國會，並要求追蹤晶片防走私；輝達與記憶體股的中國業務能見度下降。",
-    "url": "https://www.opb.org/article/2026/12/22/heres-whats-in-the-new-bill-limiting-nvidia-chip-sales-to-china/"
+    "date": "2026-12-28",
+    "source": "24/7 Wall St.",
+    "tag": "太空 SPCX 🚀",
+    "title": "🚀 SpaceX 一個月大漲 22%，Starship 進展帶動",
+    "summary": "Starship 第 16 次飛行回收助推器並部署 Starlink V3 後，SpaceX 股價一個月漲約 22%，優於 Rocket Lab 與洛克希德；IPO 禁售期賣壓已被消化，成交量放大。",
+    "url": "https://247wallst.com/investing/2026/12/28/starship-will-enable-radical-breakthroughs-in-understanding-the-universe-says-elon-musk-spacex-stock-has-surged-22-in-a-month/"
   }
 ]
